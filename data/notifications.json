@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at": "2026-12-02T07:23:57.584383-05:00",
+  "updated_at": "2026-12-02T09:02:10.677453-05:00",
   "n1": {
     "slot": "n1",
     "time_label": "10:00 AM ET",
@@ -214,5 +214,220 @@
     ],
     "etf_top5": [],
     "etf_bottom5": []
+  },
+  "n2": {
+    "slot": "n2",
+    "time_label": "12:30 PM ET",
+    "triggered_at": "2026-12-02T09:02:10.677453-05:00",
+    "alert_count": 17,
+    "alerts": [
+      {
+        "type": "stock",
+        "ticker": "BE",
+        "label": "BE",
+        "symbol": "BE",
+        "name": "Bloom Energy Corporation",
+        "pct": 18.09,
+        "price": 227.22,
+        "mkt_cap": 67179118592,
+        "atr_pct": 10.09,
+        "adr_pct": 10.7
+      },
+      {
+        "type": "stock",
+        "ticker": "SMMT",
+        "label": "SMMT",
+        "symbol": "SMMT",
+        "name": "Summit Therapeutics Inc.",
+        "pct": 15.04,
+        "price": 23.48,
+        "mkt_cap": 18778456064,
+        "atr_pct": 8.54,
+        "adr_pct": 10.85
+      },
+      {
+        "type": "stock",
+        "ticker": "SLS",
+        "label": "SLS",
+        "symbol": "SLS",
+        "name": "SELLAS Life Sciences Group, Inc",
+        "pct": 14.35,
+        "price": 16.65,
+        "mkt_cap": 3615187456,
+        "atr_pct": 16.95,
+        "adr_pct": 14.07
+      },
+      {
+        "type": "stock",
+        "ticker": "RBRK",
+        "label": "RBRK",
+        "symbol": "RBRK",
+        "name": "Rubrik, Inc.",
+        "pct": -13.6,
+        "price": 100.85,
+        "mkt_cap": 20757809152,
+        "atr_pct": 8.89,
+        "adr_pct": 6.68
+      },
+      {
+        "type": "stock",
+        "ticker": "AMPL",
+        "label": "AMPL",
+        "symbol": "AMPL",
+        "name": "Amplitude, Inc.",
+        "pct": 10.91,
+        "price": 19.41,
+        "mkt_cap": 2474735104,
+        "atr_pct": 4.73,
+        "adr_pct": 6.11
+      },
+      {
+        "type": "stock",
+        "ticker": "SEI",
+        "label": "SEI",
+        "symbol": "SEI",
+        "name": "Solaris Energy Infrastructure, ",
+        "pct": 9.72,
+        "price": 71.0,
+        "mkt_cap": 7090130432,
+        "atr_pct": 8.44,
+        "adr_pct": 8.99
+      },
+      {
+        "type": "stock",
+        "ticker": "PWR",
+        "label": "PWR",
+        "symbol": "PWR",
+        "name": "Quanta Services, Inc.",
+        "pct": 9.42,
+        "price": 652.43,
+        "mkt_cap": 98306293760,
+        "atr_pct": 5.17,
+        "adr_pct": 5.31
+      },
+      {
+        "type": "stock",
+        "ticker": "NCLH",
+        "label": "NCLH",
+        "symbol": "NCLH",
+        "name": "Norwegian Cruise Line Holdings ",
+        "pct": 8.73,
+        "price": 19.05,
+        "mkt_cap": 8749197312,
+        "atr_pct": 4.41,
+        "adr_pct": 4.49
+      },
+      {
+        "type": "stock",
+        "ticker": "DIOD",
+        "label": "DIOD",
+        "symbol": "DIOD",
+        "name": "Diodes Incorporated",
+        "pct": 8.49,
+        "price": 90.35,
+        "mkt_cap": 4129022464,
+        "atr_pct": 7.64,
+        "adr_pct": 7.7
+      },
+      {
+        "type": "stock",
+        "ticker": "AMD",
+        "label": "AMD",
+        "symbol": "AMD",
+        "name": "Advanced Micro Devices, Inc.",
+        "pct": 8.4,
+        "price": 463.7,
+        "mkt_cap": 767453954048,
+        "atr_pct": 10.01,
+        "adr_pct": 8.68
+      },
+      {
+        "type": "stock",
+        "ticker": "MPWR",
+        "label": "MPWR",
+        "symbol": "MPWR",
+        "name": "Monolithic Power Systems, Inc.",
+        "pct": 8.35,
+        "price": 1425.77,
+        "mkt_cap": 69531951104,
+        "atr_pct": 7.79,
+        "adr_pct": 7.54
+      },
+      {
+        "type": "stock",
+        "ticker": "VSTS",
+        "label": "VSTS",
+        "symbol": "VSTS",
+        "name": "Vestis Corporation",
+        "pct": 8.01,
+        "price": 15.78,
+        "mkt_cap": 2086908544,
+        "atr_pct": 4.06,
+        "adr_pct": 4.39
+      },
+      {
+        "type": "stock",
+        "ticker": "RDNT",
+        "label": "RDNT",
+        "symbol": "RDNT",
+        "name": "RadNet, Inc.",
+        "pct": -7.57,
+        "price": 67.37,
+        "mkt_cap": 5307064832,
+        "atr_pct": 4.51,
+        "adr_pct": 4.9
+      },
+      {
+        "type": "stock",
+        "ticker": "GLOB",
+        "label": "GLOB",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "pct": -6.97,
+        "price": 47.27,
+        "mkt_cap": 2041097600,
+        "atr_pct": 5.72,
+        "adr_pct": 5.51
+      },
+      {
+        "type": "stock",
+        "ticker": "BIP",
+        "label": "BIP",
+        "symbol": "BIP",
+        "name": "Brookfield Infrastructure Partn",
+        "pct": -6.08,
+        "price": 45.55,
+        "mkt_cap": 51181641728,
+        "atr_pct": 4.72,
+        "adr_pct": 4.35
+      },
+      {
+        "type": "stock",
+        "ticker": "PII",
+        "label": "PII",
+        "symbol": "PII",
+        "name": "Polaris Inc.",
+        "pct": -5.99,
+        "price": 63.44,
+        "mkt_cap": 3611383296,
+        "atr_pct": 3.33,
+        "adr_pct": 3.58
+      },
+      {
+        "type": "stock",
+        "ticker": "UHS",
+        "label": "UHS",
+        "symbol": "UHS",
+        "name": "Universal Health Services, Inc.",
+        "pct": -5.21,
+        "price": 176.57,
+        "mkt_cap": 10179634176,
+        "atr_pct": 3.95,
+        "adr_pct": 3.65
+      }
+    ],
+    "etf_top5": [],
+    "etf_bottom5": [],
+    "sector_rotation": []
   }
 }
