@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at": "2026-12-02T09:02:10.677453-05:00",
+  "updated_at": "2026-12-02T10:44:14.794399-05:00",
   "n1": {
     "slot": "n1",
     "time_label": "10:00 AM ET",
@@ -429,5 +429,184 @@
     "etf_top5": [],
     "etf_bottom5": [],
     "sector_rotation": []
+  },
+  "n3": {
+    "slot": "n3",
+    "time_label": "3:30 PM ET",
+    "triggered_at": "2026-12-02T10:44:14.794399-05:00",
+    "alert_count": 14,
+    "alerts": [
+      {
+        "type": "stock",
+        "ticker": "LFTO",
+        "label": "LFTO",
+        "symbol": "LFTO",
+        "name": "Liftoff Mobile, Inc.",
+        "pct": 11.68,
+        "price": 26.77,
+        "mkt_cap": 4536023040,
+        "atr_pct": 8.68,
+        "adr_pct": 8.42
+      },
+      {
+        "type": "stock",
+        "ticker": "SMMT",
+        "label": "SMMT",
+        "symbol": "SMMT",
+        "name": "Summit Therapeutics Inc.",
+        "pct": 10.4,
+        "price": 25.92,
+        "mkt_cap": 20731879424,
+        "atr_pct": 8.26,
+        "adr_pct": 10.88
+      },
+      {
+        "type": "stock",
+        "ticker": "GTLB",
+        "label": "GTLB",
+        "symbol": "GTLB",
+        "name": "GitLab Inc.",
+        "pct": 8.7,
+        "price": 51.71,
+        "mkt_cap": 8615661568,
+        "atr_pct": 5.66,
+        "adr_pct": 5.98
+      },
+      {
+        "type": "stock",
+        "ticker": "CHA",
+        "label": "CHA",
+        "symbol": "CHA",
+        "name": "Chagee Holdings Limited",
+        "pct": 8.19,
+        "price": 12.71,
+        "mkt_cap": 2424601856,
+        "atr_pct": 6.43,
+        "adr_pct": 6.16
+      },
+      {
+        "type": "stock",
+        "ticker": "BOX",
+        "label": "BOX",
+        "symbol": "BOX",
+        "name": "Box, Inc.",
+        "pct": 7.83,
+        "price": 49.24,
+        "mkt_cap": 6756451840,
+        "atr_pct": 3.6,
+        "adr_pct": 3.54
+      },
+      {
+        "type": "stock",
+        "ticker": "MRNA",
+        "label": "MRNA",
+        "symbol": "MRNA",
+        "name": "Moderna, Inc.",
+        "pct": 7.47,
+        "price": 256.36,
+        "mkt_cap": 103728619520,
+        "atr_pct": 6.27,
+        "adr_pct": 7.88
+      },
+      {
+        "type": "stock",
+        "ticker": "BHC",
+        "label": "BHC",
+        "symbol": "BHC",
+        "name": "Bausch Health Companies Inc.",
+        "pct": 6.18,
+        "price": 8.86,
+        "mkt_cap": 3314131712,
+        "atr_pct": 3.84,
+        "adr_pct": 4.01
+      },
+      {
+        "type": "stock",
+        "ticker": "NTAP",
+        "label": "NTAP",
+        "symbol": "NTAP",
+        "name": "NetApp, Inc.",
+        "pct": -6.16,
+        "price": 168.67,
+        "mkt_cap": 33129994240,
+        "atr_pct": 6.51,
+        "adr_pct": 5.5
+      },
+      {
+        "type": "stock",
+        "ticker": "CDNA",
+        "label": "CDNA",
+        "symbol": "CDNA",
+        "name": "CareDx, Inc.",
+        "pct": 6.08,
+        "price": 83.85,
+        "mkt_cap": 4405712384,
+        "atr_pct": 5.3,
+        "adr_pct": 6.05
+      },
+      {
+        "type": "stock",
+        "ticker": "HNGE",
+        "label": "HNGE",
+        "symbol": "HNGE",
+        "name": "Hinge Health, Inc.",
+        "pct": 5.95,
+        "price": 114.83,
+        "mkt_cap": 9332790272,
+        "atr_pct": 5.27,
+        "adr_pct": 5.5
+      },
+      {
+        "type": "stock",
+        "ticker": "SWKS",
+        "label": "SWKS",
+        "symbol": "SWKS",
+        "name": "Skyworks Solutions, Inc.",
+        "pct": -5.9,
+        "price": 79.37,
+        "mkt_cap": 18640412672,
+        "atr_pct": 6.2,
+        "adr_pct": 5.98
+      },
+      {
+        "type": "stock",
+        "ticker": "FRPT",
+        "label": "FRPT",
+        "symbol": "FRPT",
+        "name": "Freshpet, Inc.",
+        "pct": 5.7,
+        "price": 67.27,
+        "mkt_cap": 3251740672,
+        "atr_pct": 4.57,
+        "adr_pct": 4.91
+      },
+      {
+        "type": "stock",
+        "ticker": "NCNO",
+        "label": "NCNO",
+        "symbol": "NCNO",
+        "name": "nCino, Inc.",
+        "pct": 5.35,
+        "price": 21.27,
+        "mkt_cap": 2249008384,
+        "atr_pct": 4.27,
+        "adr_pct": 3.81
+      },
+      {
+        "type": "stock",
+        "ticker": "TXG",
+        "label": "TXG",
+        "symbol": "TXG",
+        "name": "10x Genomics, Inc.",
+        "pct": 5.27,
+        "price": 59.71,
+        "mkt_cap": 7853906432,
+        "atr_pct": 8.26,
+        "adr_pct": 8.7
+      }
+    ],
+    "etf_top5": [],
+    "etf_bottom5": [],
+    "indices_range": []
   }
 }
