@@ -1,10 +1,10 @@
 {
   "date": "2026-12-04",
-  "updated_at": "2026-12-04T19:35:33.457151-05:00",
+  "updated_at": "2026-12-04T21:01:01.397322-05:00",
   "n3": {
     "slot": "n3",
     "time_label": "3:30 PM ET",
-    "triggered_at": "2026-12-04T19:35:33.457151-05:00",
+    "triggered_at": "2026-12-04T21:01:01.397322-05:00",
     "alert_count": 16,
     "alerts": [
       {
@@ -16,8 +16,8 @@
         "pct": 23.89,
         "price": 66.02,
         "mkt_cap": 3361889024,
-        "atr_pct": 4.84,
-        "adr_pct": 5.09
+        "atr_pct": NaN,
+        "adr_pct": 4.23
       },
       {
         "type": "stock",
@@ -28,8 +28,8 @@
         "pct": 19.98,
         "price": 31.89,
         "mkt_cap": 11099286528,
-        "atr_pct": 5.65,
-        "adr_pct": 6.08
+        "atr_pct": NaN,
+        "adr_pct": 5.73
       },
       {
         "type": "stock",
@@ -40,8 +40,8 @@
         "pct": 15.07,
         "price": 88.28,
         "mkt_cap": 16499747840,
-        "atr_pct": 5.12,
-        "adr_pct": 4.17
+        "atr_pct": NaN,
+        "adr_pct": 3.95
       },
       {
         "type": "stock",
@@ -52,8 +52,8 @@
         "pct": 9.62,
         "price": 75.92,
         "mkt_cap": 6063567872,
-        "atr_pct": 10.73,
-        "adr_pct": 6.58
+        "atr_pct": NaN,
+        "adr_pct": 6.6
       },
       {
         "type": "stock",
@@ -64,8 +64,8 @@
         "pct": 8.31,
         "price": 178.25,
         "mkt_cap": 130962014208,
-        "atr_pct": 4.69,
-        "adr_pct": 4.94
+        "atr_pct": NaN,
+        "adr_pct": 4.87
       },
       {
         "type": "stock",
@@ -76,8 +76,8 @@
         "pct": -8.25,
         "price": 51.52,
         "mkt_cap": 13801910272,
-        "atr_pct": 9.78,
-        "adr_pct": 12.79
+        "atr_pct": NaN,
+        "adr_pct": 12.29
       },
       {
         "type": "stock",
@@ -88,8 +88,8 @@
         "pct": -8.12,
         "price": 1339.74,
         "mkt_cap": 65336438784,
-        "atr_pct": 8.1,
-        "adr_pct": 7.06
+        "atr_pct": NaN,
+        "adr_pct": 7.16
       },
       {
         "type": "stock",
@@ -100,8 +100,8 @@
         "pct": 8.08,
         "price": 77.08,
         "mkt_cap": 7435746304,
-        "atr_pct": 6.87,
-        "adr_pct": 5.66
+        "atr_pct": NaN,
+        "adr_pct": 5.42
       },
       {
         "type": "stock",
@@ -112,8 +112,8 @@
         "pct": -8.02,
         "price": 451.14,
         "mkt_cap": 746666328064,
-        "atr_pct": 9.38,
-        "adr_pct": 8.12
+        "atr_pct": NaN,
+        "adr_pct": 8.27
       },
       {
         "type": "stock",
@@ -124,7 +124,7 @@
         "pct": 6.92,
         "price": 72.16,
         "mkt_cap": 2081254400,
-        "atr_pct": 5.3,
+        "atr_pct": NaN,
         "adr_pct": 7.25
       },
       {
@@ -136,8 +136,8 @@
         "pct": 6.83,
         "price": 35.81,
         "mkt_cap": 4902386688,
-        "atr_pct": 5.89,
-        "adr_pct": 6.17
+        "atr_pct": NaN,
+        "adr_pct": 5.92
       },
       {
         "type": "stock",
@@ -148,8 +148,8 @@
         "pct": 6.11,
         "price": 41.88,
         "mkt_cap": 5245797888,
-        "atr_pct": 6.05,
-        "adr_pct": 7.72
+        "atr_pct": NaN,
+        "adr_pct": 7.68
       },
       {
         "type": "stock",
@@ -160,8 +160,8 @@
         "pct": 6.09,
         "price": 49.79,
         "mkt_cap": 7902844928,
-        "atr_pct": 4.21,
-        "adr_pct": 4.44
+        "atr_pct": NaN,
+        "adr_pct": 4.38
       },
       {
         "type": "stock",
@@ -172,8 +172,8 @@
         "pct": 5.44,
         "price": 18.22,
         "mkt_cap": 3191707648,
-        "atr_pct": 3.83,
-        "adr_pct": 4.35
+        "atr_pct": NaN,
+        "adr_pct": 4.3
       },
       {
         "type": "stock",
@@ -184,8 +184,8 @@
         "pct": 5.06,
         "price": 12.87,
         "mkt_cap": 2810931456,
-        "atr_pct": 3.83,
-        "adr_pct": 4.91
+        "atr_pct": NaN,
+        "adr_pct": 4.9
       },
       {
         "type": "stock",
@@ -196,8 +196,8 @@
         "pct": 5.05,
         "price": 49.08,
         "mkt_cap": 5965826048,
-        "atr_pct": 3.91,
-        "adr_pct": 3.95
+        "atr_pct": NaN,
+        "adr_pct": 3.8
       }
     ],
     "etf_top5": [],
