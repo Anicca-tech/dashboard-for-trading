@@ -1,133 +1,163 @@
 {
-  "generated_at": "2026-11-29T13:20:38.601330-05:00",
-  "week_of": "Week of November 29, 2026",
+  "generated_at": "2026-12-06T13:19:32.141493-05:00",
+  "week_of": "Week of December 06, 2026",
   "new_filings": [
     {
-      "company": "AUDDIA INC.  (AUUD)",
+      "company": "Quantinuum Inc.  (QNT)",
       "ticker": "",
       "form": "",
-      "filed": "2026-11-27"
+      "filed": "2026-12-04"
     },
     {
-      "company": "Stewards, Inc.  (SWRD)",
+      "company": "LIBERTYSTREAM INFRASTRUCTURE PARTNERS INC.  (LSTM)",
       "ticker": "",
       "form": "",
-      "filed": "2026-11-27"
+      "filed": "2026-12-04"
     },
     {
-      "company": "Our Bond, Inc.  (OBAI)",
+      "company": "Palomino Laboratories Inc.  (PALX)",
       "ticker": "",
       "form": "",
-      "filed": "2026-11-27"
+      "filed": "2026-12-04"
     },
     {
-      "company": "DataMeds AI, Inc.  (MEDS)",
+      "company": "BEHNEH Ltd  (BENE)",
       "ticker": "",
       "form": "",
-      "filed": "2026-11-27"
+      "filed": "2026-12-04"
     },
     {
-      "company": "B & T Global Holding Ltd.",
+      "company": "Fidelity NEAR Fund",
       "ticker": "",
       "form": "",
-      "filed": "2026-11-27"
+      "filed": "2026-12-04"
     },
     {
-      "company": "Elvictor Group, Inc.  (ELVG)",
+      "company": "Fidelity Hyperliquid Fund",
       "ticker": "",
       "form": "",
-      "filed": "2026-11-27"
+      "filed": "2026-12-04"
     },
     {
-      "company": "Atrium Therapeutics, Inc.  (RNA)",
+      "company": "Card Edge Technology, Inc.",
       "ticker": "",
       "form": "",
-      "filed": "2026-11-27"
+      "filed": "2026-12-04"
     },
     {
-      "company": "Spirit SPAC Europa Acquisition Corp",
+      "company": "CALLAN JMB INC.  (CJMB)",
       "ticker": "",
       "form": "",
-      "filed": "2026-11-27"
+      "filed": "2026-12-03"
     },
     {
-      "company": "Decent Holding Inc.  (DXST)",
+      "company": "Park Ha Biological Technology Co., Ltd.  (BYAH)",
       "ticker": "",
       "form": "",
-      "filed": "2026-11-27"
+      "filed": "2026-12-03"
     },
     {
-      "company": "GREENPOWER MOTOR Co INC.  (GP)",
+      "company": "VCI Global Ltd  (VCIG)",
       "ticker": "",
       "form": "",
-      "filed": "2026-11-27"
+      "filed": "2026-12-03"
     },
     {
-      "company": "SU Group Holdings Ltd  (SUGP)",
+      "company": "Encore Medical, Inc.  (EMI)",
       "ticker": "",
       "form": "",
-      "filed": "2026-11-25"
+      "filed": "2026-12-03"
     },
     {
-      "company": "DarkPulse, Inc.  (DPLS)",
+      "company": "Alaska Silver Corp.  (WAMFF)",
       "ticker": "",
       "form": "",
-      "filed": "2026-11-25"
+      "filed": "2026-12-03"
     },
     {
-      "company": "BIOTRICITY INC.  (BTCY)",
+      "company": "Vertical Data Inc.  (VDTA)",
       "ticker": "",
       "form": "",
-      "filed": "2026-11-25"
+      "filed": "2026-12-02"
     },
     {
-      "company": "Compute AI Acquisition Corp.  (AICP)",
+      "company": "Londonla Inc.",
       "ticker": "",
       "form": "",
-      "filed": "2026-11-25"
+      "filed": "2026-12-02"
     },
     {
-      "company": "CSTS Enterprises Inc.",
+      "company": "VS Trust  (SVIX, UVIX)",
       "ticker": "",
       "form": "",
-      "filed": "2026-11-25"
+      "filed": "2026-12-02"
     },
     {
-      "company": "bioAffinity Technologies, Inc.  (BIAF, BIAFW)",
+      "company": "NeuroSense Therapeutics Ltd.  (NRSN, NRSNW)",
       "ticker": "",
       "form": "",
-      "filed": "2026-11-25"
+      "filed": "2026-12-02"
     },
     {
-      "company": "Kalohexis, Inc.",
+      "company": "KAT Construction Services, Inc.",
       "ticker": "",
       "form": "",
-      "filed": "2026-11-25"
+      "filed": "2026-12-02"
     },
     {
-      "company": "Crestone Strategic Capital Acquisition Corp  (CSCM)",
+      "company": "PURPLE BIOTECH LTD.  (PPBT)",
       "ticker": "",
       "form": "",
-      "filed": "2026-11-25"
+      "filed": "2026-12-02"
     },
     {
-      "company": "EON Resources Inc.  (EONR, EONR-WT)",
+      "company": "Fairmount Biotech Opportunities Corp.",
       "ticker": "",
       "form": "",
-      "filed": "2026-11-25"
+      "filed": "2026-12-02"
     },
     {
-      "company": "ALGOBIZZ Ltd",
+      "company": "Conexeu Sciences Inc.  (CNXU)",
       "ticker": "",
       "form": "",
-      "filed": "2026-11-25"
+      "filed": "2026-12-02"
     }
   ],
   "recently_priced": [
     {
-      "company": "Yesway, Inc.  (YSWY)",
+      "company": "Guerrilla RF, Inc.  (GUER)",
       "ticker": "",
-      "priced_date": "2026-11-23"
+      "priced_date": "2026-12-04"
+    },
+    {
+      "company": "Football Manager SPAC Inc.  (FBLL)",
+      "ticker": "",
+      "priced_date": "2026-12-04"
+    },
+    {
+      "company": "Reformation Inc.  (REF)",
+      "ticker": "",
+      "priced_date": "2026-12-03"
+    },
+    {
+      "company": "Aptevo Therapeutics Inc.  (APVO)",
+      "ticker": "",
+      "priced_date": "2026-12-03"
+    },
+    {
+      "company": "Liftoff Mobile, Inc.  (LFTO)",
+      "ticker": "",
+      "priced_date": "2026-12-03"
+    },
+    {
+      "company": "Research Alliance Corp V",
+      "ticker": "",
+      "priced_date": "2026-12-02"
+    },
+    {
+      "company": "Uptrend Holdings Ltd",
+      "ticker": "",
+      "priced_date": "2026-11-30"
     }
   ],
   "delayed_withdrawn": [],
