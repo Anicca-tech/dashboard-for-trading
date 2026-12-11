@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at": "2026-12-11T02:04:29.203378-05:00",
+  "updated_at": "2026-12-11T03:09:58.704842-05:00",
   "n1": {
     "slot": "n1",
     "time_label": "10:00 AM ET",
@@ -166,5 +166,172 @@
     ],
     "etf_top5": [],
     "etf_bottom5": []
+  },
+  "n2": {
+    "slot": "n2",
+    "time_label": "12:30 PM ET",
+    "triggered_at": "2026-12-11T03:09:58.704842-05:00",
+    "alert_count": 13,
+    "alerts": [
+      {
+        "type": "stock",
+        "ticker": "VKTX",
+        "label": "VKTX",
+        "symbol": "VKTX",
+        "name": "Viking Therapeutics, Inc.",
+        "pct": 15.57,
+        "price": 40.39,
+        "mkt_cap": 5150621184,
+        "atr_pct": 6.17,
+        "adr_pct": 7.53
+      },
+      {
+        "type": "stock",
+        "ticker": "URI",
+        "label": "URI",
+        "symbol": "URI",
+        "name": "United Rentals, Inc.",
+        "pct": -10.24,
+        "price": 1048.82,
+        "mkt_cap": 64939352064,
+        "atr_pct": 5.54,
+        "adr_pct": 4.35
+      },
+      {
+        "type": "stock",
+        "ticker": "KVYO",
+        "label": "KVYO",
+        "symbol": "KVYO",
+        "name": "Klaviyo, Inc. Series A",
+        "pct": -9.56,
+        "price": 21.1,
+        "mkt_cap": 5940965888,
+        "atr_pct": 6.84,
+        "adr_pct": 6.06
+      },
+      {
+        "type": "stock",
+        "ticker": "CTOS",
+        "label": "CTOS",
+        "symbol": "CTOS",
+        "name": "Custom Truck One Source, Inc.",
+        "pct": -9.28,
+        "price": 9.38,
+        "mkt_cap": 2130886016,
+        "atr_pct": 6.06,
+        "adr_pct": 5.34
+      },
+      {
+        "type": "stock",
+        "ticker": "GRAL",
+        "label": "GRAL",
+        "symbol": "GRAL",
+        "name": "GRAIL, Inc.",
+        "pct": -9.05,
+        "price": 100.54,
+        "mkt_cap": 4520496640,
+        "atr_pct": 6.82,
+        "adr_pct": 6.72
+      },
+      {
+        "type": "stock",
+        "ticker": "CHYM",
+        "label": "CHYM",
+        "symbol": "CHYM",
+        "name": "Chime Financial, Inc.",
+        "pct": -9.01,
+        "price": 33.43,
+        "mkt_cap": 12829824000,
+        "atr_pct": 4.27,
+        "adr_pct": 4.01
+      },
+      {
+        "type": "stock",
+        "ticker": "TWST",
+        "label": "TWST",
+        "symbol": "TWST",
+        "name": "Twist Bioscience Corporation",
+        "pct": -8.92,
+        "price": 100.65,
+        "mkt_cap": 6862184960,
+        "atr_pct": 8.82,
+        "adr_pct": 8.59
+      },
+      {
+        "type": "stock",
+        "ticker": "ETSY",
+        "label": "ETSY",
+        "symbol": "ETSY",
+        "name": "Etsy, Inc.",
+        "pct": -8.79,
+        "price": 73.66,
+        "mkt_cap": 6349925888,
+        "atr_pct": 5.09,
+        "adr_pct": 4.81
+      },
+      {
+        "type": "stock",
+        "ticker": "KNSA",
+        "label": "KNSA",
+        "symbol": "KNSA",
+        "name": "Kiniksa Pharmaceuticals Interna",
+        "pct": -8.77,
+        "price": 101.17,
+        "mkt_cap": 7949099008,
+        "atr_pct": 4.58,
+        "adr_pct": 3.98
+      },
+      {
+        "type": "stock",
+        "ticker": "CRBG",
+        "label": "CRBG",
+        "symbol": "CRBG",
+        "name": "Corebridge Financial Inc.",
+        "pct": -8.36,
+        "price": 31.04,
+        "mkt_cap": 13610292224,
+        "atr_pct": 3.78,
+        "adr_pct": 3.21
+      },
+      {
+        "type": "stock",
+        "ticker": "EQH",
+        "label": "EQH",
+        "symbol": "EQH",
+        "name": "Equitable Holdings, Inc.",
+        "pct": -8.25,
+        "price": 47.95,
+        "mkt_cap": 12787177472,
+        "atr_pct": 3.74,
+        "adr_pct": 3.11
+      },
+      {
+        "type": "stock",
+        "ticker": "SUNB",
+        "label": "SUNB",
+        "symbol": "SUNB",
+        "name": "Sunbelt Rentals Holdings, Inc.",
+        "pct": -8.08,
+        "price": 78.31,
+        "mkt_cap": 32088688640,
+        "atr_pct": 4.59,
+        "adr_pct": 3.63
+      },
+      {
+        "type": "stock",
+        "ticker": "VSNT",
+        "label": "VSNT",
+        "symbol": "VSNT",
+        "name": "Versant Media Group, Inc.",
+        "pct": 5.42,
+        "price": 37.72,
+        "mkt_cap": 5156048384,
+        "atr_pct": 3.7,
+        "adr_pct": 3.37
+      }
+    ],
+    "etf_top5": [],
+    "etf_bottom5": [],
+    "sector_rotation": []
   }
 }
