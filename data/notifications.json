@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at": "2026-12-15T07:56:57.994770-05:00",
+  "updated_at": "2026-12-15T09:46:44.363848-05:00",
   "n1": {
     "slot": "n1",
     "time_label": "10:00 AM ET",
@@ -621,5 +621,64 @@
     "etf_top5": [],
     "etf_bottom5": [],
     "sector_rotation": []
+  },
+  "n3": {
+    "slot": "n3",
+    "time_label": "3:30 PM ET",
+    "triggered_at": "2026-12-15T09:46:44.363848-05:00",
+    "alert_count": 4,
+    "alerts": [
+      {
+        "type": "stock",
+        "ticker": "RLAY",
+        "label": "RLAY",
+        "symbol": "RLAY",
+        "name": "Relay Therapeutics, Inc.",
+        "pct": 14.4,
+        "price": 22.4,
+        "mkt_cap": 4949492224,
+        "atr_pct": 5.23,
+        "adr_pct": 5.77
+      },
+      {
+        "type": "stock",
+        "ticker": "MANE",
+        "label": "MANE",
+        "symbol": "MANE",
+        "name": "Veradermics, Incorporated",
+        "pct": 13.69,
+        "price": 146.37,
+        "mkt_cap": 6176151040,
+        "atr_pct": 5.16,
+        "adr_pct": 5.03
+      },
+      {
+        "type": "stock",
+        "ticker": "KOD",
+        "label": "KOD",
+        "symbol": "KOD",
+        "name": "Kodiak Sciences Inc",
+        "pct": 6.79,
+        "price": 127.12,
+        "mkt_cap": 8313082880,
+        "atr_pct": 5.0,
+        "adr_pct": 5.9
+      },
+      {
+        "type": "stock",
+        "ticker": "SLS",
+        "label": "SLS",
+        "symbol": "SLS",
+        "name": "SELLAS Life Sciences Group, Inc",
+        "pct": -6.03,
+        "price": 13.3,
+        "mkt_cap": 2887807488,
+        "atr_pct": 11.29,
+        "adr_pct": 12.94
+      }
+    ],
+    "etf_top5": [],
+    "etf_bottom5": [],
+    "indices_range": []
   }
 }
