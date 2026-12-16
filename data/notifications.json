@@ -1,631 +1,10 @@
 {
-  "date": "2026-12-15",
-  "updated_at": "2026-12-15T19:35:27.558344-05:00",
+  "date": "2026-12-16",
+  "updated_at": "2026-12-16T01:56:55.495007-05:00",
   "n1": {
     "slot": "n1",
     "time_label": "10:00 AM ET",
-    "triggered_at": "2026-12-15T06:21:25.585161-05:00",
-    "alert_count": 25,
-    "alerts": [
-      {
-        "type": "stock",
-        "ticker": "BRVE",
-        "label": "BRVE",
-        "symbol": "BRVE",
-        "name": "Braveheart Bio, Inc.",
-        "pct": 24.45,
-        "price": 34.26,
-        "mkt_cap": 2811776256,
-        "atr_pct": 7.16,
-        "adr_pct": 9.99
-      },
-      {
-        "type": "stock",
-        "ticker": "ORKA",
-        "label": "ORKA",
-        "symbol": "ORKA",
-        "name": "Oruka Therapeutics, Inc.",
-        "pct": 16.26,
-        "price": 109.37,
-        "mkt_cap": 7417731584,
-        "atr_pct": 6.23,
-        "adr_pct": 5.87
-      },
-      {
-        "type": "stock",
-        "ticker": "SLS",
-        "label": "SLS",
-        "symbol": "SLS",
-        "name": "SELLAS Life Sciences Group, Inc",
-        "pct": -14.52,
-        "price": 14.15,
-        "mkt_cap": 3073452288,
-        "atr_pct": 10.87,
-        "adr_pct": 13.42
-      },
-      {
-        "type": "stock",
-        "ticker": "PRM",
-        "label": "PRM",
-        "symbol": "PRM",
-        "name": "Perimeter Group Inc.",
-        "pct": 11.5,
-        "price": 31.5,
-        "mkt_cap": 5160390656,
-        "atr_pct": 5.66,
-        "adr_pct": 5.06
-      },
-      {
-        "type": "stock",
-        "ticker": "COAG",
-        "label": "COAG",
-        "symbol": "COAG",
-        "name": "Hemab Therapeutics Holdings, In",
-        "pct": 9.66,
-        "price": 46.53,
-        "mkt_cap": 2174375168,
-        "atr_pct": 7.27,
-        "adr_pct": 7.56
-      },
-      {
-        "type": "stock",
-        "ticker": "LQDA",
-        "label": "LQDA",
-        "symbol": "LQDA",
-        "name": "Liquidia Corporation",
-        "pct": 8.22,
-        "price": 65.99,
-        "mkt_cap": 5946123776,
-        "atr_pct": 5.27,
-        "adr_pct": 5.61
-      },
-      {
-        "type": "stock",
-        "ticker": "ECO",
-        "label": "ECO",
-        "symbol": "ECO",
-        "name": "Okeanis Eco Tankers Corp.",
-        "pct": -7.58,
-        "price": 73.43,
-        "mkt_cap": 2867049216,
-        "atr_pct": 4.85,
-        "adr_pct": 3.8
-      },
-      {
-        "type": "stock",
-        "ticker": "DHT",
-        "label": "DHT",
-        "symbol": "DHT",
-        "name": "DHT Holdings, Inc.",
-        "pct": -7.1,
-        "price": 20.01,
-        "mkt_cap": 3564998656,
-        "atr_pct": 4.62,
-        "adr_pct": 3.89
-      },
-      {
-        "type": "stock",
-        "ticker": "VCTR",
-        "label": "VCTR",
-        "symbol": "VCTR",
-        "name": "Victory Capital Holdings, Inc. ",
-        "pct": -6.23,
-        "price": 112.46,
-        "mkt_cap": 7166903296,
-        "atr_pct": 4.33,
-        "adr_pct": 4.07
-      },
-      {
-        "type": "stock",
-        "ticker": "TRMD",
-        "label": "TRMD",
-        "symbol": "TRMD",
-        "name": "TORM plc",
-        "pct": -6.17,
-        "price": 33.31,
-        "mkt_cap": 3426324736,
-        "atr_pct": 3.6,
-        "adr_pct": 3.03
-      },
-      {
-        "type": "stock",
-        "ticker": "TARS",
-        "label": "TARS",
-        "symbol": "TARS",
-        "name": "Tarsus Pharmaceuticals, Inc.",
-        "pct": 6.1,
-        "price": 79.66,
-        "mkt_cap": 3927680512,
-        "atr_pct": 4.65,
-        "adr_pct": 4.86
-      },
-      {
-        "type": "stock",
-        "ticker": "TNGX",
-        "label": "TNGX",
-        "symbol": "TNGX",
-        "name": "Tango Therapeutics, Inc.",
-        "pct": -6.07,
-        "price": 24.84,
-        "mkt_cap": 4208418816,
-        "atr_pct": 6.97,
-        "adr_pct": 6.87
-      },
-      {
-        "type": "stock",
-        "ticker": "VIK",
-        "label": "VIK",
-        "symbol": "VIK",
-        "name": "Viking Holdings Ltd",
-        "pct": -6.04,
-        "price": 95.18,
-        "mkt_cap": 42109734912,
-        "atr_pct": 3.38,
-        "adr_pct": 3.91
-      },
-      {
-        "type": "stock",
-        "ticker": "INCY",
-        "label": "INCY",
-        "symbol": "INCY",
-        "name": "Incyte Corporation",
-        "pct": 5.9,
-        "price": 123.46,
-        "mkt_cap": 25165160448,
-        "atr_pct": 3.26,
-        "adr_pct": 3.07
-      },
-      {
-        "type": "stock",
-        "ticker": "VIRT",
-        "label": "VIRT",
-        "symbol": "VIRT",
-        "name": "Virtu Financial, Inc.",
-        "pct": -5.87,
-        "price": 55.51,
-        "mkt_cap": 12031574016,
-        "atr_pct": 5.27,
-        "adr_pct": 4.7
-      },
-      {
-        "type": "stock",
-        "ticker": "CMG",
-        "label": "CMG",
-        "symbol": "CMG",
-        "name": "Chipotle Mexican Grill, Inc.",
-        "pct": -5.8,
-        "price": 37.69,
-        "mkt_cap": 47676903424,
-        "atr_pct": 3.63,
-        "adr_pct": 3.2
-      },
-      {
-        "type": "stock",
-        "ticker": "U",
-        "label": "U",
-        "symbol": "U",
-        "name": "Unity Software Inc.",
-        "pct": -5.77,
-        "price": 49.65,
-        "mkt_cap": 22036094976,
-        "atr_pct": 6.02,
-        "adr_pct": 5.72
-      },
-      {
-        "type": "stock",
-        "ticker": "PRAX",
-        "label": "PRAX",
-        "symbol": "PRAX",
-        "name": "Praxis Precision Medicines, Inc",
-        "pct": -5.73,
-        "price": 363.1,
-        "mkt_cap": 10149209088,
-        "atr_pct": 6.51,
-        "adr_pct": 6.28
-      },
-      {
-        "type": "stock",
-        "ticker": "DOCS",
-        "label": "DOCS",
-        "symbol": "DOCS",
-        "name": "Doximity, Inc.",
-        "pct": -5.7,
-        "price": 28.64,
-        "mkt_cap": 5109646848,
-        "atr_pct": 4.3,
-        "adr_pct": 4.19
-      },
-      {
-        "type": "stock",
-        "ticker": "UTHR",
-        "label": "UTHR",
-        "symbol": "UTHR",
-        "name": "United Therapeutics Corporation",
-        "pct": 5.55,
-        "price": 569.93,
-        "mkt_cap": 24272592896,
-        "atr_pct": 3.93,
-        "adr_pct": 3.68
-      },
-      {
-        "type": "stock",
-        "ticker": "TMDX",
-        "label": "TMDX",
-        "symbol": "TMDX",
-        "name": "TransMedics Group, Inc.",
-        "pct": 5.4,
-        "price": 95.12,
-        "mkt_cap": 3303887104,
-        "atr_pct": 4.57,
-        "adr_pct": 4.9
-      },
-      {
-        "type": "stock",
-        "ticker": "XERS",
-        "label": "XERS",
-        "symbol": "XERS",
-        "name": "Xeris Biopharma Holdings, Inc.",
-        "pct": 5.38,
-        "price": 19.18,
-        "mkt_cap": 3504186624,
-        "atr_pct": 3.66,
-        "adr_pct": 3.75
-      },
-      {
-        "type": "stock",
-        "ticker": "HOG",
-        "label": "HOG",
-        "symbol": "HOG",
-        "name": "Harley-Davidson, Inc.",
-        "pct": -5.38,
-        "price": 28.15,
-        "mkt_cap": 2842934784,
-        "atr_pct": 4.95,
-        "adr_pct": 4.03
-      },
-      {
-        "type": "stock",
-        "ticker": "CHA",
-        "label": "CHA",
-        "symbol": "CHA",
-        "name": "Chagee Holdings Limited",
-        "pct": 5.16,
-        "price": 13.87,
-        "mkt_cap": 2645887232,
-        "atr_pct": 5.68,
-        "adr_pct": 6.23
-      },
-      {
-        "type": "stock",
-        "ticker": "TIGO",
-        "label": "TIGO",
-        "symbol": "TIGO",
-        "name": "Millicom International Cellular",
-        "pct": 5.15,
-        "price": 85.91,
-        "mkt_cap": 14407966720,
-        "atr_pct": 3.71,
-        "adr_pct": 3.91
-      }
-    ],
-    "etf_top5": [],
-    "etf_bottom5": []
-  },
-  "n2": {
-    "slot": "n2",
-    "time_label": "12:30 PM ET",
-    "triggered_at": "2026-12-15T07:56:57.994770-05:00",
-    "alert_count": 25,
-    "alerts": [
-      {
-        "type": "stock",
-        "ticker": "BRVE",
-        "label": "BRVE",
-        "symbol": "BRVE",
-        "name": "Braveheart Bio, Inc.",
-        "pct": 24.45,
-        "price": 34.26,
-        "mkt_cap": 2811776256,
-        "atr_pct": 7.16,
-        "adr_pct": 9.99
-      },
-      {
-        "type": "stock",
-        "ticker": "ORKA",
-        "label": "ORKA",
-        "symbol": "ORKA",
-        "name": "Oruka Therapeutics, Inc.",
-        "pct": 16.26,
-        "price": 109.37,
-        "mkt_cap": 7417731584,
-        "atr_pct": 6.23,
-        "adr_pct": 5.87
-      },
-      {
-        "type": "stock",
-        "ticker": "SLS",
-        "label": "SLS",
-        "symbol": "SLS",
-        "name": "SELLAS Life Sciences Group, Inc",
-        "pct": -14.52,
-        "price": 14.15,
-        "mkt_cap": 3073452288,
-        "atr_pct": 10.87,
-        "adr_pct": 13.42
-      },
-      {
-        "type": "stock",
-        "ticker": "PRM",
-        "label": "PRM",
-        "symbol": "PRM",
-        "name": "Perimeter Group Inc.",
-        "pct": 11.5,
-        "price": 31.5,
-        "mkt_cap": 5160390656,
-        "atr_pct": 5.66,
-        "adr_pct": 5.06
-      },
-      {
-        "type": "stock",
-        "ticker": "COAG",
-        "label": "COAG",
-        "symbol": "COAG",
-        "name": "Hemab Therapeutics Holdings, In",
-        "pct": 9.66,
-        "price": 46.53,
-        "mkt_cap": 2174375168,
-        "atr_pct": 7.27,
-        "adr_pct": 7.56
-      },
-      {
-        "type": "stock",
-        "ticker": "LQDA",
-        "label": "LQDA",
-        "symbol": "LQDA",
-        "name": "Liquidia Corporation",
-        "pct": 8.22,
-        "price": 65.99,
-        "mkt_cap": 5946123776,
-        "atr_pct": 5.27,
-        "adr_pct": 5.61
-      },
-      {
-        "type": "stock",
-        "ticker": "ECO",
-        "label": "ECO",
-        "symbol": "ECO",
-        "name": "Okeanis Eco Tankers Corp.",
-        "pct": -7.58,
-        "price": 73.43,
-        "mkt_cap": 2867049216,
-        "atr_pct": 4.85,
-        "adr_pct": 3.8
-      },
-      {
-        "type": "stock",
-        "ticker": "DHT",
-        "label": "DHT",
-        "symbol": "DHT",
-        "name": "DHT Holdings, Inc.",
-        "pct": -7.1,
-        "price": 20.01,
-        "mkt_cap": 3564998656,
-        "atr_pct": 4.62,
-        "adr_pct": 3.89
-      },
-      {
-        "type": "stock",
-        "ticker": "VCTR",
-        "label": "VCTR",
-        "symbol": "VCTR",
-        "name": "Victory Capital Holdings, Inc. ",
-        "pct": -6.23,
-        "price": 112.46,
-        "mkt_cap": 7166903296,
-        "atr_pct": 4.33,
-        "adr_pct": 4.07
-      },
-      {
-        "type": "stock",
-        "ticker": "TRMD",
-        "label": "TRMD",
-        "symbol": "TRMD",
-        "name": "TORM plc",
-        "pct": -6.17,
-        "price": 33.31,
-        "mkt_cap": 3426324736,
-        "atr_pct": 3.6,
-        "adr_pct": 3.03
-      },
-      {
-        "type": "stock",
-        "ticker": "TARS",
-        "label": "TARS",
-        "symbol": "TARS",
-        "name": "Tarsus Pharmaceuticals, Inc.",
-        "pct": 6.1,
-        "price": 79.66,
-        "mkt_cap": 3927680512,
-        "atr_pct": 4.65,
-        "adr_pct": 4.86
-      },
-      {
-        "type": "stock",
-        "ticker": "TNGX",
-        "label": "TNGX",
-        "symbol": "TNGX",
-        "name": "Tango Therapeutics, Inc.",
-        "pct": -6.07,
-        "price": 24.84,
-        "mkt_cap": 4208418816,
-        "atr_pct": 6.97,
-        "adr_pct": 6.87
-      },
-      {
-        "type": "stock",
-        "ticker": "VIK",
-        "label": "VIK",
-        "symbol": "VIK",
-        "name": "Viking Holdings Ltd",
-        "pct": -6.04,
-        "price": 95.18,
-        "mkt_cap": 42109734912,
-        "atr_pct": 3.38,
-        "adr_pct": 3.91
-      },
-      {
-        "type": "stock",
-        "ticker": "INCY",
-        "label": "INCY",
-        "symbol": "INCY",
-        "name": "Incyte Corporation",
-        "pct": 5.9,
-        "price": 123.46,
-        "mkt_cap": 25165160448,
-        "atr_pct": 3.26,
-        "adr_pct": 3.07
-      },
-      {
-        "type": "stock",
-        "ticker": "VIRT",
-        "label": "VIRT",
-        "symbol": "VIRT",
-        "name": "Virtu Financial, Inc.",
-        "pct": -5.87,
-        "price": 55.51,
-        "mkt_cap": 12031574016,
-        "atr_pct": 5.27,
-        "adr_pct": 4.7
-      },
-      {
-        "type": "stock",
-        "ticker": "CMG",
-        "label": "CMG",
-        "symbol": "CMG",
-        "name": "Chipotle Mexican Grill, Inc.",
-        "pct": -5.8,
-        "price": 37.69,
-        "mkt_cap": 47676903424,
-        "atr_pct": 3.63,
-        "adr_pct": 3.2
-      },
-      {
-        "type": "stock",
-        "ticker": "U",
-        "label": "U",
-        "symbol": "U",
-        "name": "Unity Software Inc.",
-        "pct": -5.77,
-        "price": 49.65,
-        "mkt_cap": 22036094976,
-        "atr_pct": 6.02,
-        "adr_pct": 5.72
-      },
-      {
-        "type": "stock",
-        "ticker": "PRAX",
-        "label": "PRAX",
-        "symbol": "PRAX",
-        "name": "Praxis Precision Medicines, Inc",
-        "pct": -5.73,
-        "price": 363.1,
-        "mkt_cap": 10149209088,
-        "atr_pct": 6.51,
-        "adr_pct": 6.28
-      },
-      {
-        "type": "stock",
-        "ticker": "DOCS",
-        "label": "DOCS",
-        "symbol": "DOCS",
-        "name": "Doximity, Inc.",
-        "pct": -5.7,
-        "price": 28.64,
-        "mkt_cap": 5109646848,
-        "atr_pct": 4.3,
-        "adr_pct": 4.19
-      },
-      {
-        "type": "stock",
-        "ticker": "UTHR",
-        "label": "UTHR",
-        "symbol": "UTHR",
-        "name": "United Therapeutics Corporation",
-        "pct": 5.55,
-        "price": 569.93,
-        "mkt_cap": 24272592896,
-        "atr_pct": 3.93,
-        "adr_pct": 3.68
-      },
-      {
-        "type": "stock",
-        "ticker": "TMDX",
-        "label": "TMDX",
-        "symbol": "TMDX",
-        "name": "TransMedics Group, Inc.",
-        "pct": 5.4,
-        "price": 95.12,
-        "mkt_cap": 3303887104,
-        "atr_pct": 4.57,
-        "adr_pct": 4.9
-      },
-      {
-        "type": "stock",
-        "ticker": "XERS",
-        "label": "XERS",
-        "symbol": "XERS",
-        "name": "Xeris Biopharma Holdings, Inc.",
-        "pct": 5.38,
-        "price": 19.18,
-        "mkt_cap": 3504186624,
-        "atr_pct": 3.66,
-        "adr_pct": 3.75
-      },
-      {
-        "type": "stock",
-        "ticker": "HOG",
-        "label": "HOG",
-        "symbol": "HOG",
-        "name": "Harley-Davidson, Inc.",
-        "pct": -5.38,
-        "price": 28.15,
-        "mkt_cap": 2842934784,
-        "atr_pct": 4.95,
-        "adr_pct": 4.03
-      },
-      {
-        "type": "stock",
-        "ticker": "CHA",
-        "label": "CHA",
-        "symbol": "CHA",
-        "name": "Chagee Holdings Limited",
-        "pct": 5.16,
-        "price": 13.87,
-        "mkt_cap": 2645887232,
-        "atr_pct": 5.68,
-        "adr_pct": 6.23
-      },
-      {
-        "type": "stock",
-        "ticker": "TIGO",
-        "label": "TIGO",
-        "symbol": "TIGO",
-        "name": "Millicom International Cellular",
-        "pct": 5.15,
-        "price": 85.91,
-        "mkt_cap": 14407966720,
-        "atr_pct": 3.71,
-        "adr_pct": 3.91
-      }
-    ],
-    "etf_top5": [],
-    "etf_bottom5": [],
-    "sector_rotation": []
-  },
-  "n3": {
-    "slot": "n3",
-    "time_label": "3:30 PM ET",
-    "triggered_at": "2026-12-15T19:35:27.558344-05:00",
+    "triggered_at": "2026-12-16T01:56:55.495007-05:00",
     "alert_count": 23,
     "alerts": [
       {
@@ -637,8 +16,8 @@
         "pct": -19.6,
         "price": 11.38,
         "mkt_cap": 2470920960,
-        "atr_pct": 14.56,
-        "adr_pct": 13.97
+        "atr_pct": NaN,
+        "adr_pct": 13.29
       },
       {
         "type": "stock",
@@ -649,8 +28,8 @@
         "pct": 16.5,
         "price": 22.81,
         "mkt_cap": 5040085504,
-        "atr_pct": 5.21,
-        "adr_pct": 5.82
+        "atr_pct": NaN,
+        "adr_pct": 5.71
       },
       {
         "type": "stock",
@@ -661,8 +40,8 @@
         "pct": 14.31,
         "price": 147.17,
         "mkt_cap": 6209907712,
-        "atr_pct": 5.2,
-        "adr_pct": 5.08
+        "atr_pct": NaN,
+        "adr_pct": 4.83
       },
       {
         "type": "stock",
@@ -673,8 +52,8 @@
         "pct": -11.19,
         "price": 87.0,
         "mkt_cap": 3911708928,
-        "atr_pct": 8.28,
-        "adr_pct": 7.39
+        "atr_pct": NaN,
+        "adr_pct": 6.68
       },
       {
         "type": "stock",
@@ -685,8 +64,8 @@
         "pct": 10.27,
         "price": 343.54,
         "mkt_cap": 123122081792,
-        "atr_pct": 8.25,
-        "adr_pct": 7.41
+        "atr_pct": NaN,
+        "adr_pct": 7.19
       },
       {
         "type": "stock",
@@ -697,8 +76,8 @@
         "pct": -7.65,
         "price": 21.01,
         "mkt_cap": 2331375616,
-        "atr_pct": 6.31,
-        "adr_pct": 6.03
+        "atr_pct": NaN,
+        "adr_pct": 5.83
       },
       {
         "type": "stock",
@@ -709,8 +88,8 @@
         "pct": -7.53,
         "price": 37.59,
         "mkt_cap": 4356302336,
-        "atr_pct": 4.06,
-        "adr_pct": 3.61
+        "atr_pct": NaN,
+        "adr_pct": 3.3
       },
       {
         "type": "stock",
@@ -721,8 +100,8 @@
         "pct": 7.49,
         "price": 41.35,
         "mkt_cap": 2688378368,
-        "atr_pct": 5.62,
-        "adr_pct": 7.02
+        "atr_pct": NaN,
+        "adr_pct": 6.99
       },
       {
         "type": "stock",
@@ -733,8 +112,8 @@
         "pct": 7.26,
         "price": 106.78,
         "mkt_cap": 22335574016,
-        "atr_pct": 9.62,
-        "adr_pct": 7.92
+        "atr_pct": NaN,
+        "adr_pct": 7.73
       },
       {
         "type": "stock",
@@ -745,8 +124,8 @@
         "pct": 7.11,
         "price": 54.4,
         "mkt_cap": 14573446144,
-        "atr_pct": 11.4,
-        "adr_pct": 12.62
+        "atr_pct": NaN,
+        "adr_pct": 12.47
       },
       {
         "type": "stock",
@@ -757,8 +136,8 @@
         "pct": 7.04,
         "price": 388.65,
         "mkt_cap": 10863370240,
-        "atr_pct": 5.95,
-        "adr_pct": 6.15
+        "atr_pct": NaN,
+        "adr_pct": 6.11
       },
       {
         "type": "stock",
@@ -769,8 +148,8 @@
         "pct": -6.8,
         "price": 31.93,
         "mkt_cap": 2620549376,
-        "atr_pct": 7.87,
-        "adr_pct": 10.16
+        "atr_pct": NaN,
+        "adr_pct": 10.09
       },
       {
         "type": "stock",
@@ -781,8 +160,8 @@
         "pct": -6.36,
         "price": 23.72,
         "mkt_cap": 5076378112,
-        "atr_pct": 4.82,
-        "adr_pct": 4.8
+        "atr_pct": NaN,
+        "adr_pct": 4.67
       },
       {
         "type": "stock",
@@ -793,8 +172,8 @@
         "pct": -6.3,
         "price": 39.28,
         "mkt_cap": 3232425216,
-        "atr_pct": 6.64,
-        "adr_pct": 5.83
+        "atr_pct": NaN,
+        "adr_pct": 5.71
       },
       {
         "type": "stock",
@@ -805,8 +184,8 @@
         "pct": 6.06,
         "price": 17.85,
         "mkt_cap": 2077523072,
-        "atr_pct": 4.86,
-        "adr_pct": 6.65
+        "atr_pct": NaN,
+        "adr_pct": 6.68
       },
       {
         "type": "stock",
@@ -817,8 +196,8 @@
         "pct": 5.85,
         "price": 33.49,
         "mkt_cap": 4305571840,
-        "atr_pct": 5.12,
-        "adr_pct": 5.44
+        "atr_pct": NaN,
+        "adr_pct": 5.42
       },
       {
         "type": "stock",
@@ -829,8 +208,8 @@
         "pct": -5.73,
         "price": 12.66,
         "mkt_cap": 3770875136,
-        "atr_pct": 4.18,
-        "adr_pct": 3.82
+        "atr_pct": NaN,
+        "adr_pct": 3.69
       },
       {
         "type": "stock",
@@ -841,8 +220,8 @@
         "pct": -5.68,
         "price": 141.85,
         "mkt_cap": 4792175616,
-        "atr_pct": 8.05,
-        "adr_pct": 7.84
+        "atr_pct": NaN,
+        "adr_pct": 7.78
       },
       {
         "type": "stock",
@@ -853,8 +232,8 @@
         "pct": 5.53,
         "price": 20.24,
         "mkt_cap": 3697848576,
-        "atr_pct": 3.75,
-        "adr_pct": 3.95
+        "atr_pct": NaN,
+        "adr_pct": 3.81
       },
       {
         "type": "stock",
@@ -865,8 +244,8 @@
         "pct": -5.3,
         "price": 26.1,
         "mkt_cap": 10252833792,
-        "atr_pct": 5.83,
-        "adr_pct": 5.02
+        "atr_pct": NaN,
+        "adr_pct": 4.87
       },
       {
         "type": "stock",
@@ -877,8 +256,8 @@
         "pct": 5.28,
         "price": 29.51,
         "mkt_cap": 2050403456,
-        "atr_pct": 7.94,
-        "adr_pct": 7.95
+        "atr_pct": NaN,
+        "adr_pct": 8.03
       },
       {
         "type": "stock",
@@ -889,7 +268,7 @@
         "pct": 5.2,
         "price": 206.54,
         "mkt_cap": 36137213952,
-        "atr_pct": 8.77,
+        "atr_pct": NaN,
         "adr_pct": 8.0
       },
       {
@@ -901,12 +280,11 @@
         "pct": -5.12,
         "price": 599.2,
         "mkt_cap": 25157898240,
-        "atr_pct": 4.1,
-        "adr_pct": 3.6
+        "atr_pct": NaN,
+        "adr_pct": 3.49
       }
     ],
     "etf_top5": [],
-    "etf_bottom5": [],
-    "indices_range": []
+    "etf_bottom5": []
   }
 }
