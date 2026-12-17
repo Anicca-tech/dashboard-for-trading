@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at": "2026-12-17T14:05:29.576528-05:00",
+  "updated_at": "2026-12-17T15:42:39.645243-05:00",
   "n1": {
     "slot": "n1",
     "time_label": "10:00 AM ET",
@@ -321,5 +321,148 @@
     "etf_top5": [],
     "etf_bottom5": [],
     "indices_range": []
+  },
+  "n2": {
+    "slot": "n2",
+    "time_label": "12:30 PM ET",
+    "triggered_at": "2026-12-17T15:42:39.645243-05:00",
+    "alert_count": 11,
+    "alerts": [
+      {
+        "type": "stock",
+        "ticker": "AGLT",
+        "label": "AGLT",
+        "symbol": "AGLT",
+        "name": "Agility Robotics, Inc.",
+        "pct": 22.47,
+        "price": 12.59,
+        "mkt_cap": 3047911680,
+        "atr_pct": 10.5,
+        "adr_pct": 15.56
+      },
+      {
+        "type": "stock",
+        "ticker": "KMX",
+        "label": "KMX",
+        "symbol": "KMX",
+        "name": "CarMax Inc",
+        "pct": 14.18,
+        "price": 56.43,
+        "mkt_cap": 8009832448,
+        "atr_pct": 4.25,
+        "adr_pct": 4.51
+      },
+      {
+        "type": "stock",
+        "ticker": "BRVE",
+        "label": "BRVE",
+        "symbol": "BRVE",
+        "name": "Braveheart Bio, Inc.",
+        "pct": 14.06,
+        "price": 40.2,
+        "mkt_cap": 3298871808,
+        "atr_pct": 7.4,
+        "adr_pct": 10.8
+      },
+      {
+        "type": "stock",
+        "ticker": "TEM",
+        "label": "TEM",
+        "symbol": "TEM",
+        "name": "Tempus AI, Inc.",
+        "pct": 13.69,
+        "price": 66.36,
+        "mkt_cap": 13269413888,
+        "atr_pct": 6.5,
+        "adr_pct": 7.29
+      },
+      {
+        "type": "stock",
+        "ticker": "MRNA",
+        "label": "MRNA",
+        "symbol": "MRNA",
+        "name": "Moderna, Inc.",
+        "pct": 13.2,
+        "price": 249.98,
+        "mkt_cap": 101147148288,
+        "atr_pct": 7.86,
+        "adr_pct": 7.5
+      },
+      {
+        "type": "stock",
+        "ticker": "MPWR",
+        "label": "MPWR",
+        "symbol": "MPWR",
+        "name": "Monolithic Power Systems, Inc.",
+        "pct": 10.52,
+        "price": 1528.05,
+        "mkt_cap": 74519945216,
+        "atr_pct": 5.79,
+        "adr_pct": 6.28
+      },
+      {
+        "type": "stock",
+        "ticker": "AMD",
+        "label": "AMD",
+        "symbol": "AMD",
+        "name": "Advanced Micro Devices, Inc.",
+        "pct": 10.42,
+        "price": 501.79,
+        "mkt_cap": 830495391744,
+        "atr_pct": 6.31,
+        "adr_pct": 7.5
+      },
+      {
+        "type": "stock",
+        "ticker": "ZETA",
+        "label": "ZETA",
+        "symbol": "ZETA",
+        "name": "Zeta Global Holdings Corp.",
+        "pct": 10.09,
+        "price": 37.78,
+        "mkt_cap": 9652516864,
+        "atr_pct": 5.6,
+        "adr_pct": 6.74
+      },
+      {
+        "type": "stock",
+        "ticker": "ALMR",
+        "label": "ALMR",
+        "symbol": "ALMR",
+        "name": "Alamar Biosciences, Inc.",
+        "pct": 9.35,
+        "price": 34.28,
+        "mkt_cap": 2381830912,
+        "atr_pct": 7.36,
+        "adr_pct": 8.31
+      },
+      {
+        "type": "stock",
+        "ticker": "GRAL",
+        "label": "GRAL",
+        "symbol": "GRAL",
+        "name": "GRAIL, Inc.",
+        "pct": -8.97,
+        "price": 90.42,
+        "mkt_cap": 4065704448,
+        "atr_pct": 9.17,
+        "adr_pct": 7.95
+      },
+      {
+        "type": "stock",
+        "ticker": "FA",
+        "label": "FA",
+        "symbol": "FA",
+        "name": "First Advantage Corporation",
+        "pct": -5.87,
+        "price": 20.04,
+        "mkt_cap": 3445424384,
+        "atr_pct": 4.32,
+        "adr_pct": 3.67
+      }
+    ],
+    "etf_top5": [],
+    "etf_bottom5": [],
+    "sector_rotation": []
   }
 }
