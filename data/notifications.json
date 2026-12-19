@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at": "2026-12-18T18:01:03.510723-05:00",
+  "updated_at": "2026-12-18T19:35:33.911956-05:00",
   "n1": {
     "slot": "n1",
     "time_label": "10:00 AM ET",
@@ -410,8 +410,8 @@
   "n3": {
     "slot": "n3",
     "time_label": "3:30 PM ET",
-    "triggered_at": "2026-12-18T18:01:03.510723-05:00",
-    "alert_count": 29,
+    "triggered_at": "2026-12-18T19:35:33.911956-05:00",
+    "alert_count": 28,
     "alerts": [
       {
         "type": "stock",
@@ -736,18 +736,6 @@
         "mkt_cap": 915176947712,
         "atr_pct": 7.6,
         "adr_pct": 7.38
-      },
-      {
-        "type": "stock",
-        "ticker": "LKNCY",
-        "label": "LKNCY",
-        "symbol": "LKNCY",
-        "name": "Luckin Coffee Inc.",
-        "pct": -5.86,
-        "price": 34.86,
-        "mkt_cap": 9980022784,
-        "atr_pct": 4.03,
-        "adr_pct": 3.47
       },
       {
         "type": "stock",
