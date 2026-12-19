@@ -1,27 +1,6 @@
 {
-  "generated_at": "2026-12-17T19:25:15.828841-05:00",
-  "as_of": "Dec 17, 2026 07:25 PM ET",
-  "count": 2,
-  "movers": [
-    {
-      "ticker": "MU",
-      "name": "Micron Technology, Inc.",
-      "ah_pct": -7.34,
-      "ah_price": 796.74,
-      "reg_price": 859.81,
-      "mkt_cap": 975827828736,
-      "volume": 48325541,
-      "catalyst": "Earnings AH (Dec 17)"
-    },
-    {
-      "ticker": "SNDK",
-      "name": "Sandisk Corporation",
-      "ah_pct": -6.88,
-      "ah_price": 89.91,
-      "reg_price": 96.55,
-      "mkt_cap": 109904306176,
-      "volume": 105669071,
-      "catalyst": "Dow Jones Futures: Nasdaq, Nvidia Fly As Palantir Leads New Buys; Micron Falls Late On Ear"
-    }
-  ]
+  "generated_at": "2026-12-18T19:20:49.548682-05:00",
+  "as_of": "Dec 18, 2026 07:20 PM ET",
+  "count": 0,
+  "movers": []
 }
