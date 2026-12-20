@@ -1,158 +1,153 @@
 {
-  "generated_at": "2026-12-13T20:24:47.814732-05:00",
-  "week_of": "Week of December 13, 2026",
+  "generated_at": "2026-12-20T10:28:01.693306-05:00",
+  "week_of": "Week of December 20, 2026",
   "new_filings": [
     {
-      "company": "AUDDIA INC.  (AUUD)",
+      "company": "ELT Design Holdings Ltd",
       "ticker": "",
       "form": "",
-      "filed": "2026-12-11"
+      "filed": "2026-12-18"
     },
     {
-      "company": "IMC Rare Earths Ltd  (IMC)",
+      "company": "Aimei Health Technology II Co., Ltd.  (AHJK)",
       "ticker": "",
       "form": "",
-      "filed": "2026-12-11"
+      "filed": "2026-12-18"
     },
     {
-      "company": "GraniteShares Platinum Trust  (PLTM)",
+      "company": "Neksai Inc.",
       "ticker": "",
       "form": "",
-      "filed": "2026-12-11"
+      "filed": "2026-12-18"
     },
     {
-      "company": "Smart Logistics Global Ltd  (SLGB)",
+      "company": "Londonla Inc.",
       "ticker": "",
       "form": "",
-      "filed": "2026-12-11"
+      "filed": "2026-12-18"
+    },
+    {
+      "company": "Biodexa Pharmaceuticals Plc  (BDRX)",
+      "ticker": "",
+      "form": "",
+      "filed": "2026-12-18"
+    },
+    {
+      "company": "Meey Global Corp",
+      "ticker": "",
+      "form": "",
+      "filed": "2026-12-18"
+    },
+    {
+      "company": "EON Resources Inc.  (EONR, EONR-WT)",
+      "ticker": "",
+      "form": "",
+      "filed": "2026-12-18"
+    },
+    {
+      "company": "Neo Aeronautics, Inc.  (NEOA)",
+      "ticker": "",
+      "form": "",
+      "filed": "2026-12-18"
+    },
+    {
+      "company": "Gold Stone Technical Inc.",
+      "ticker": "",
+      "form": "",
+      "filed": "2026-12-18"
+    },
+    {
+      "company": "CoVolt Power, Inc.",
+      "ticker": "",
+      "form": "",
+      "filed": "2026-12-18"
+    },
+    {
+      "company": "Diagonal Therapeutics, Inc.",
+      "ticker": "",
+      "form": "",
+      "filed": "2026-12-18"
+    },
+    {
+      "company": "Artios Pharma Ltd",
+      "ticker": "",
+      "form": "",
+      "filed": "2026-12-18"
+    },
+    {
+      "company": "Blue Laser Fusion, Inc.",
+      "ticker": "",
+      "form": "",
+      "filed": "2026-12-18"
+    },
+    {
+      "company": "Remix Therapeutics, Inc.  (RMTX)",
+      "ticker": "",
+      "form": "",
+      "filed": "2026-12-18"
+    },
+    {
+      "company": "MINERALRITE Corp  (RITE)",
+      "ticker": "",
+      "form": "",
+      "filed": "2026-12-17"
+    },
+    {
+      "company": "Our Bond, Inc.  (OBAI)",
+      "ticker": "",
+      "form": "",
+      "filed": "2026-12-17"
+    },
+    {
+      "company": "Mobile-health Network Solutions  (MNDR)",
+      "ticker": "",
+      "form": "",
+      "filed": "2026-12-17"
+    },
+    {
+      "company": "ConsumerDirect, Inc",
+      "ticker": "",
+      "form": "",
+      "filed": "2026-12-17"
     },
     {
       "company": "Laris Growth Acquisition Corp.  (LARS)",
       "ticker": "",
       "form": "",
-      "filed": "2026-12-11"
+      "filed": "2026-12-17"
     },
     {
-      "company": "Tailored Brands, Inc. / DE",
+      "company": "POMDOCTOR Ltd  (POM)",
       "ticker": "",
       "form": "",
-      "filed": "2026-12-11"
-    },
-    {
-      "company": "Starton Holdings, Inc.",
-      "ticker": "",
-      "form": "",
-      "filed": "2026-12-11"
-    },
-    {
-      "company": "American Barrick Gold Corp  (ABGC)",
-      "ticker": "",
-      "form": "",
-      "filed": "2026-12-11"
-    },
-    {
-      "company": "Ja-Lika Corp",
-      "ticker": "",
-      "form": "",
-      "filed": "2026-12-11"
-    },
-    {
-      "company": "KeySavings Bancorp, Inc.",
-      "ticker": "",
-      "form": "",
-      "filed": "2026-12-11"
-    },
-    {
-      "company": "Holvek Technologies Corp",
-      "ticker": "",
-      "form": "",
-      "filed": "2026-12-10"
-    },
-    {
-      "company": "CITYLIFE CREATOR Ltd",
-      "ticker": "",
-      "form": "",
-      "filed": "2026-12-10"
-    },
-    {
-      "company": "PHAOS TECHNOLOGY HOLDINGS (CAYMAN) Ltd  (POAS)",
-      "ticker": "",
-      "form": "",
-      "filed": "2026-12-10"
-    },
-    {
-      "company": "Koei Group Co., Ltd.  (KOEI)",
-      "ticker": "",
-      "form": "",
-      "filed": "2026-12-10"
-    },
-    {
-      "company": "ABVC BIOPHARMA, INC.  (ABVC, ECOC)",
-      "ticker": "",
-      "form": "",
-      "filed": "2026-12-10"
-    },
-    {
-      "company": "Red Wisdom Creation Ltd",
-      "ticker": "",
-      "form": "",
-      "filed": "2026-12-10"
-    },
-    {
-      "company": "Tempest Therapeutics, Inc.  (TPST)",
-      "ticker": "",
-      "form": "",
-      "filed": "2026-12-10"
-    },
-    {
-      "company": "GOWell Energy Technology  (GOW)",
-      "ticker": "",
-      "form": "",
-      "filed": "2026-12-10"
-    },
-    {
-      "company": "Hacker Interstellar Inc.  (SOUD)",
-      "ticker": "",
-      "form": "",
-      "filed": "2026-12-10"
-    },
-    {
-      "company": "Stewards, Inc.  (SWRD)",
-      "ticker": "",
-      "form": "",
-      "filed": "2026-12-09"
+      "filed": "2026-12-17"
     }
   ],
   "recently_priced": [
     {
-      "company": "PURPLE BIOTECH LTD.  (PPBT)",
+      "company": "TryHard Holdings Ltd  (THH)",
       "ticker": "",
-      "priced_date": "2026-12-09"
+      "priced_date": "2026-12-18"
     },
     {
-      "company": "SOLV Energy, Inc.  (MWH)",
+      "company": "Nexalin Technology, Inc.  (NXL)",
       "ticker": "",
-      "priced_date": "2026-12-09"
+      "priced_date": "2026-12-17"
     },
     {
-      "company": "Arxis, Inc.  (ARXS)",
+      "company": "LIS Technologies Inc  (LIS)",
       "ticker": "",
-      "priced_date": "2026-12-09"
+      "priced_date": "2026-12-17"
     },
     {
-      "company": "AKANDA CORP.  (AKAN)",
+      "company": "AUDDIA INC.  (AUUD)",
       "ticker": "",
-      "priced_date": "2026-12-08"
+      "priced_date": "2026-12-16"
     },
     {
-      "company": "Our Bond, Inc.  (OBAI)",
+      "company": "Kartoon Studios Acquisition Corp  (KACQ)",
       "ticker": "",
-      "priced_date": "2026-12-07"
-    },
-    {
-      "company": "GeoVax Labs, Inc.  (GOVX)",
-      "ticker": "",
-      "priced_date": "2026-12-07"
+      "priced_date": "2026-12-16"
     }
   ],
   "delayed_withdrawn": [],
