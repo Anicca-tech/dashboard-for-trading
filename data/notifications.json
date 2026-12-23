@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at": "2026-12-23T14:54:21.277654-05:00",
+  "updated_at": "2026-12-23T16:27:55.018439-05:00",
   "n3": {
     "slot": "n3",
     "time_label": "3:30 PM ET",
@@ -213,5 +213,148 @@
     ],
     "etf_top5": [],
     "etf_bottom5": []
+  },
+  "n2": {
+    "slot": "n2",
+    "time_label": "12:30 PM ET",
+    "triggered_at": "2026-12-23T16:27:55.018439-05:00",
+    "alert_count": 11,
+    "alerts": [
+      {
+        "type": "stock",
+        "ticker": "ANT",
+        "label": "ANT",
+        "symbol": "ANT",
+        "name": "Anthropic, PBC",
+        "pct": 10.92,
+        "price": 152.91,
+        "mkt_cap": 2043893383168,
+        "atr_pct": 7.88,
+        "adr_pct": 9.86
+      },
+      {
+        "type": "stock",
+        "ticker": "AGLT",
+        "label": "AGLT",
+        "symbol": "AGLT",
+        "name": "Agility Robotics, Inc.",
+        "pct": -8.09,
+        "price": 14.54,
+        "mkt_cap": 3519986944,
+        "atr_pct": 10.73,
+        "adr_pct": 15.99
+      },
+      {
+        "type": "stock",
+        "ticker": "ERAS",
+        "label": "ERAS",
+        "symbol": "ERAS",
+        "name": "Erasca, Inc.",
+        "pct": 7.73,
+        "price": 19.64,
+        "mkt_cap": 7440323072,
+        "atr_pct": 5.87,
+        "adr_pct": 6.82
+      },
+      {
+        "type": "stock",
+        "ticker": "WING",
+        "label": "WING",
+        "symbol": "WING",
+        "name": "Wingstop Inc.",
+        "pct": 7.15,
+        "price": 161.46,
+        "mkt_cap": 4367998976,
+        "atr_pct": 5.39,
+        "adr_pct": 5.82
+      },
+      {
+        "type": "stock",
+        "ticker": "BRVE",
+        "label": "BRVE",
+        "symbol": "BRVE",
+        "name": "Braveheart Bio, Inc.",
+        "pct": -7.05,
+        "price": 32.85,
+        "mkt_cap": 2696055040,
+        "atr_pct": 11.27,
+        "adr_pct": 11.01
+      },
+      {
+        "type": "stock",
+        "ticker": "COLD",
+        "label": "COLD",
+        "symbol": "COLD",
+        "name": "Americold Realty Trust, Inc.",
+        "pct": 6.11,
+        "price": 15.8,
+        "mkt_cap": 4532994048,
+        "atr_pct": 3.57,
+        "adr_pct": 3.43
+      },
+      {
+        "type": "stock",
+        "ticker": "YOU",
+        "label": "YOU",
+        "symbol": "YOU",
+        "name": "Clear Secure, Inc.",
+        "pct": -5.92,
+        "price": 52.95,
+        "mkt_cap": 7988852224,
+        "atr_pct": 6.44,
+        "adr_pct": 6.53
+      },
+      {
+        "type": "stock",
+        "ticker": "LYCA",
+        "label": "LYCA",
+        "symbol": "LYCA",
+        "name": "Lycia Therapeutics, Inc.",
+        "pct": -5.41,
+        "price": 42.48,
+        "mkt_cap": 2451254528,
+        "atr_pct": 10.56,
+        "adr_pct": 10.97
+      },
+      {
+        "type": "stock",
+        "ticker": "GPK",
+        "label": "GPK",
+        "symbol": "GPK",
+        "name": "Graphic Packaging Holding Compa",
+        "pct": 5.27,
+        "price": 10.39,
+        "mkt_cap": 3076375808,
+        "atr_pct": 3.91,
+        "adr_pct": 3.77
+      },
+      {
+        "type": "stock",
+        "ticker": "DXC",
+        "label": "DXC",
+        "symbol": "DXC",
+        "name": "DXC Technology Company",
+        "pct": -5.24,
+        "price": 14.11,
+        "mkt_cap": 2193691136,
+        "atr_pct": 4.97,
+        "adr_pct": 4.55
+      },
+      {
+        "type": "stock",
+        "ticker": "ADMA",
+        "label": "ADMA",
+        "symbol": "ADMA",
+        "name": "ADMA Biologics Inc",
+        "pct": 5.02,
+        "price": 13.59,
+        "mkt_cap": 3015001088,
+        "atr_pct": 3.26,
+        "adr_pct": 3.97
+      }
+    ],
+    "etf_top5": [],
+    "etf_bottom5": [],
+    "sector_rotation": []
   }
 }
