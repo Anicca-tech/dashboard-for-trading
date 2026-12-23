@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at": "2026-12-23T14:05:34.287615-05:00",
+  "updated_at": "2026-12-23T14:54:21.277654-05:00",
   "n3": {
     "slot": "n3",
     "time_label": "3:30 PM ET",
@@ -95,5 +95,123 @@
     "etf_top5": [],
     "etf_bottom5": [],
     "indices_range": []
+  },
+  "n1": {
+    "slot": "n1",
+    "time_label": "10:00 AM ET",
+    "triggered_at": "2026-12-23T14:54:21.277654-05:00",
+    "alert_count": 9,
+    "alerts": [
+      {
+        "type": "stock",
+        "ticker": "ANT",
+        "label": "ANT",
+        "symbol": "ANT",
+        "name": "Anthropic, PBC",
+        "pct": 10.67,
+        "price": 152.56,
+        "mkt_cap": 2039215030272,
+        "atr_pct": 7.89,
+        "adr_pct": 9.85
+      },
+      {
+        "type": "stock",
+        "ticker": "AGLT",
+        "label": "AGLT",
+        "symbol": "AGLT",
+        "name": "Agility Robotics, Inc.",
+        "pct": -7.9,
+        "price": 14.57,
+        "mkt_cap": 3527249664,
+        "atr_pct": 10.7,
+        "adr_pct": 15.99
+      },
+      {
+        "type": "stock",
+        "ticker": "BRVE",
+        "label": "BRVE",
+        "symbol": "BRVE",
+        "name": "Braveheart Bio, Inc.",
+        "pct": -6.83,
+        "price": 32.92,
+        "mkt_cap": 2702210560,
+        "atr_pct": 11.24,
+        "adr_pct": 11.01
+      },
+      {
+        "type": "stock",
+        "ticker": "ERAS",
+        "label": "ERAS",
+        "symbol": "ERAS",
+        "name": "Erasca, Inc.",
+        "pct": 6.28,
+        "price": 19.38,
+        "mkt_cap": 7339932160,
+        "atr_pct": 5.85,
+        "adr_pct": 6.75
+      },
+      {
+        "type": "stock",
+        "ticker": "WING",
+        "label": "WING",
+        "symbol": "WING",
+        "name": "Wingstop Inc.",
+        "pct": 5.97,
+        "price": 159.67,
+        "mkt_cap": 4319641088,
+        "atr_pct": 5.39,
+        "adr_pct": 5.77
+      },
+      {
+        "type": "stock",
+        "ticker": "LYCA",
+        "label": "LYCA",
+        "symbol": "LYCA",
+        "name": "Lycia Therapeutics, Inc.",
+        "pct": -5.68,
+        "price": 42.36,
+        "mkt_cap": 2444330240,
+        "atr_pct": 10.47,
+        "adr_pct": 10.88
+      },
+      {
+        "type": "stock",
+        "ticker": "IQMX",
+        "label": "IQMX",
+        "symbol": "IQMX",
+        "name": "IQM Quantum Computers Oyj",
+        "pct": -5.23,
+        "price": 13.58,
+        "mkt_cap": 2723705344,
+        "atr_pct": 9.6,
+        "adr_pct": 11.12
+      },
+      {
+        "type": "stock",
+        "ticker": "YOU",
+        "label": "YOU",
+        "symbol": "YOU",
+        "name": "Clear Secure, Inc.",
+        "pct": -5.18,
+        "price": 53.37,
+        "mkt_cap": 8051842560,
+        "atr_pct": 6.31,
+        "adr_pct": 6.47
+      },
+      {
+        "type": "stock",
+        "ticker": "DXC",
+        "label": "DXC",
+        "symbol": "DXC",
+        "name": "DXC Technology Company",
+        "pct": -5.14,
+        "price": 14.12,
+        "mkt_cap": 2196023296,
+        "atr_pct": 4.96,
+        "adr_pct": 4.54
+      }
+    ],
+    "etf_top5": [],
+    "etf_bottom5": []
   }
 }
