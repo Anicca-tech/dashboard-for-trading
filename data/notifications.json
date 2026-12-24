@@ -1,10 +1,10 @@
 {
   "date": "2026-12-23",
-  "updated_at": "2026-12-23T18:49:57.444853-05:00",
+  "updated_at": "2026-12-23T19:35:35.912933-05:00",
   "n3": {
     "slot": "n3",
     "time_label": "3:30 PM ET",
-    "triggered_at": "2026-12-23T18:49:57.444853-05:00",
+    "triggered_at": "2026-12-23T19:35:35.912933-05:00",
     "alert_count": 11,
     "alerts": [
       {
@@ -16,8 +16,8 @@
         "pct": 10.92,
         "price": 152.91,
         "mkt_cap": 2043893383168,
-        "atr_pct": 7.88,
-        "adr_pct": 9.86
+        "atr_pct": 8.09,
+        "adr_pct": 9.76
       },
       {
         "type": "stock",
@@ -28,8 +28,8 @@
         "pct": -8.09,
         "price": 14.54,
         "mkt_cap": 3519986944,
-        "atr_pct": 10.73,
-        "adr_pct": 15.99
+        "atr_pct": 10.79,
+        "adr_pct": 15.79
       },
       {
         "type": "stock",
@@ -40,8 +40,8 @@
         "pct": 7.73,
         "price": 19.64,
         "mkt_cap": 7440323072,
-        "atr_pct": 5.87,
-        "adr_pct": 6.82
+        "atr_pct": 5.97,
+        "adr_pct": 6.39
       },
       {
         "type": "stock",
@@ -52,8 +52,8 @@
         "pct": 7.15,
         "price": 161.46,
         "mkt_cap": 4367998976,
-        "atr_pct": 5.39,
-        "adr_pct": 5.82
+        "atr_pct": 5.44,
+        "adr_pct": 5.73
       },
       {
         "type": "stock",
@@ -64,8 +64,8 @@
         "pct": -7.05,
         "price": 32.85,
         "mkt_cap": 2696055040,
-        "atr_pct": 11.27,
-        "adr_pct": 11.01
+        "atr_pct": 11.15,
+        "adr_pct": 10.76
       },
       {
         "type": "stock",
@@ -76,8 +76,8 @@
         "pct": 6.11,
         "price": 15.8,
         "mkt_cap": 4532994048,
-        "atr_pct": 3.57,
-        "adr_pct": 3.43
+        "atr_pct": 3.55,
+        "adr_pct": 3.37
       },
       {
         "type": "stock",
@@ -88,8 +88,8 @@
         "pct": -5.92,
         "price": 52.95,
         "mkt_cap": 7988852224,
-        "atr_pct": 6.44,
-        "adr_pct": 6.53
+        "atr_pct": 6.32,
+        "adr_pct": 6.45
       },
       {
         "type": "stock",
@@ -100,8 +100,8 @@
         "pct": -5.41,
         "price": 42.48,
         "mkt_cap": 2451254528,
-        "atr_pct": 10.56,
-        "adr_pct": 10.97
+        "atr_pct": 9.61,
+        "adr_pct": 10.36
       },
       {
         "type": "stock",
@@ -112,8 +112,8 @@
         "pct": 5.27,
         "price": 10.39,
         "mkt_cap": 3076375808,
-        "atr_pct": 3.91,
-        "adr_pct": 3.77
+        "atr_pct": 4.0,
+        "adr_pct": 3.79
       },
       {
         "type": "stock",
@@ -124,8 +124,8 @@
         "pct": -5.24,
         "price": 14.11,
         "mkt_cap": 2193691136,
-        "atr_pct": 4.97,
-        "adr_pct": 4.55
+        "atr_pct": 4.82,
+        "adr_pct": 4.46
       },
       {
         "type": "stock",
@@ -136,8 +136,8 @@
         "pct": 5.02,
         "price": 13.59,
         "mkt_cap": 3015001088,
-        "atr_pct": 3.25,
-        "adr_pct": 3.97
+        "atr_pct": 3.2,
+        "adr_pct": 3.87
       }
     ],
     "etf_top5": [],
