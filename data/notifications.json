@@ -1,10 +1,10 @@
 {
   "date": "2026-12-28",
-  "updated_at": "2026-12-28T14:05:36.005446-05:00",
+  "updated_at": "2026-12-28T16:35:35.851721-05:00",
   "n3": {
     "slot": "n3",
     "time_label": "3:30 PM ET",
-    "triggered_at": "2026-12-28T14:05:36.005446-05:00",
+    "triggered_at": "2026-12-28T16:35:35.851721-05:00",
     "alert_count": 5,
     "alerts": [
       {
@@ -13,23 +13,11 @@
         "label": "AGLT",
         "symbol": "AGLT",
         "name": "Agility Robotics, Inc.",
-        "pct": -11.03,
-        "price": 15.89,
-        "mkt_cap": 3846808320,
-        "atr_pct": 11.42,
-        "adr_pct": 14.96
-      },
-      {
-        "type": "stock",
-        "ticker": "MRNA",
-        "label": "MRNA",
-        "symbol": "MRNA",
-        "name": "Moderna, Inc.",
-        "pct": -7.64,
-        "price": 231.69,
-        "mkt_cap": 93746667520,
-        "atr_pct": 8.29,
-        "adr_pct": 7.27
+        "pct": -11.2,
+        "price": 15.86,
+        "mkt_cap": 3839545600,
+        "atr_pct": 11.49,
+        "adr_pct": 15.0
       },
       {
         "type": "stock",
@@ -37,11 +25,35 @@
         "label": "QNT",
         "symbol": "QNT",
         "name": "Quantinuum Inc.",
-        "pct": -6.88,
-        "price": 59.62,
-        "mkt_cap": 15970514944,
-        "atr_pct": 9.52,
+        "pct": -7.28,
+        "price": 59.36,
+        "mkt_cap": 15902200832,
+        "atr_pct": 9.55,
         "adr_pct": 11.87
+      },
+      {
+        "type": "stock",
+        "ticker": "YOU",
+        "label": "YOU",
+        "symbol": "YOU",
+        "name": "Clear Secure, Inc.",
+        "pct": 6.54,
+        "price": 58.12,
+        "mkt_cap": 8768877568,
+        "atr_pct": 5.69,
+        "adr_pct": 6.26
+      },
+      {
+        "type": "stock",
+        "ticker": "MRNA",
+        "label": "MRNA",
+        "symbol": "MRNA",
+        "name": "Moderna, Inc.",
+        "pct": -6.39,
+        "price": 234.82,
+        "mkt_cap": 95013093376,
+        "atr_pct": 8.18,
+        "adr_pct": 7.27
       },
       {
         "type": "stock",
@@ -49,23 +61,11 @@
         "label": "IQMX",
         "symbol": "IQMX",
         "name": "IQM Quantum Computers Oyj",
-        "pct": -5.72,
-        "price": 12.69,
-        "mkt_cap": 2545200384,
-        "atr_pct": 10.48,
+        "pct": -5.42,
+        "price": 12.73,
+        "mkt_cap": 2553222912,
+        "atr_pct": 10.44,
         "adr_pct": 10.57
-      },
-      {
-        "type": "stock",
-        "ticker": "FIGS",
-        "label": "FIGS",
-        "symbol": "FIGS",
-        "name": "FIGS, Inc.",
-        "pct": -5.16,
-        "price": 21.86,
-        "mkt_cap": 3623767552,
-        "atr_pct": 4.41,
-        "adr_pct": 4.42
       }
     ],
     "etf_top5": [],
