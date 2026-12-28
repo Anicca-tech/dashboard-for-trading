@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-25",
-  "updated_at": "2026-12-25T19:35:28.573649-05:00",
+  "date": "2026-12-28",
+  "updated_at": "2026-12-28T14:05:36.005446-05:00",
   "n3": {
     "slot": "n3",
     "time_label": "3:30 PM ET",
-    "triggered_at": "2026-12-25T19:35:28.573649-05:00",
+    "triggered_at": "2026-12-28T14:05:36.005446-05:00",
     "alert_count": 5,
     "alerts": [
       {
@@ -13,204 +13,63 @@
         "label": "AGLT",
         "symbol": "AGLT",
         "name": "Agility Robotics, Inc.",
-        "pct": 22.83,
-        "price": 17.86,
-        "mkt_cap": 4323725312,
-        "atr_pct": 9.84,
-        "adr_pct": 15.33
+        "pct": -11.03,
+        "price": 15.89,
+        "mkt_cap": 3846808320,
+        "atr_pct": 11.42,
+        "adr_pct": 14.96
       },
       {
         "type": "stock",
-        "ticker": "LYCA",
-        "label": "LYCA",
-        "symbol": "LYCA",
-        "name": "Lycia Therapeutics, Inc.",
-        "pct": 10.19,
-        "price": 46.81,
-        "mkt_cap": 2701111808,
-        "atr_pct": 9.16,
-        "adr_pct": 10.4
+        "ticker": "MRNA",
+        "label": "MRNA",
+        "symbol": "MRNA",
+        "name": "Moderna, Inc.",
+        "pct": -7.64,
+        "price": 231.69,
+        "mkt_cap": 93746667520,
+        "atr_pct": 8.29,
+        "adr_pct": 7.27
       },
       {
         "type": "stock",
-        "ticker": "GNRC",
-        "label": "GNRC",
-        "symbol": "GNRC",
-        "name": "Generac Holdlings Inc.",
-        "pct": 6.41,
-        "price": 239.55,
-        "mkt_cap": 14130810880,
-        "atr_pct": 4.58,
-        "adr_pct": 4.19
+        "ticker": "QNT",
+        "label": "QNT",
+        "symbol": "QNT",
+        "name": "Quantinuum Inc.",
+        "pct": -6.88,
+        "price": 59.62,
+        "mkt_cap": 15970514944,
+        "atr_pct": 9.52,
+        "adr_pct": 11.87
       },
       {
         "type": "stock",
-        "ticker": "HSAI",
-        "label": "HSAI",
-        "symbol": "HSAI",
-        "name": "Hesai Group",
-        "pct": 5.71,
-        "price": 17.77,
-        "mkt_cap": 2772955904,
-        "atr_pct": 5.25,
-        "adr_pct": 4.23
+        "ticker": "IQMX",
+        "label": "IQMX",
+        "symbol": "IQMX",
+        "name": "IQM Quantum Computers Oyj",
+        "pct": -5.72,
+        "price": 12.69,
+        "mkt_cap": 2545200384,
+        "atr_pct": 10.48,
+        "adr_pct": 10.57
       },
       {
         "type": "stock",
-        "ticker": "MGNI",
-        "label": "MGNI",
-        "symbol": "MGNI",
-        "name": "Magnite, Inc.",
-        "pct": 5.62,
-        "price": 33.27,
-        "mkt_cap": 4776223744,
-        "atr_pct": 3.87,
-        "adr_pct": 3.78
+        "ticker": "FIGS",
+        "label": "FIGS",
+        "symbol": "FIGS",
+        "name": "FIGS, Inc.",
+        "pct": -5.16,
+        "price": 21.86,
+        "mkt_cap": 3623767552,
+        "atr_pct": 4.41,
+        "adr_pct": 4.42
       }
     ],
     "etf_top5": [],
     "etf_bottom5": [],
     "indices_range": []
-  },
-  "n1": {
-    "slot": "n1",
-    "time_label": "10:00 AM ET",
-    "triggered_at": "2026-12-25T14:44:37.903395-05:00",
-    "alert_count": 5,
-    "alerts": [
-      {
-        "type": "stock",
-        "ticker": "AGLT",
-        "label": "AGLT",
-        "symbol": "AGLT",
-        "name": "Agility Robotics, Inc.",
-        "pct": 22.83,
-        "price": 17.86,
-        "mkt_cap": 4323725312,
-        "atr_pct": 9.84,
-        "adr_pct": 15.33
-      },
-      {
-        "type": "stock",
-        "ticker": "LYCA",
-        "label": "LYCA",
-        "symbol": "LYCA",
-        "name": "Lycia Therapeutics, Inc.",
-        "pct": 10.19,
-        "price": 46.81,
-        "mkt_cap": 2701111808,
-        "atr_pct": 9.16,
-        "adr_pct": 10.4
-      },
-      {
-        "type": "stock",
-        "ticker": "GNRC",
-        "label": "GNRC",
-        "symbol": "GNRC",
-        "name": "Generac Holdlings Inc.",
-        "pct": 6.41,
-        "price": 239.55,
-        "mkt_cap": 14130810880,
-        "atr_pct": 4.58,
-        "adr_pct": 4.19
-      },
-      {
-        "type": "stock",
-        "ticker": "HSAI",
-        "label": "HSAI",
-        "symbol": "HSAI",
-        "name": "Hesai Group",
-        "pct": 5.71,
-        "price": 17.77,
-        "mkt_cap": 2772955904,
-        "atr_pct": 5.25,
-        "adr_pct": 4.23
-      },
-      {
-        "type": "stock",
-        "ticker": "MGNI",
-        "label": "MGNI",
-        "symbol": "MGNI",
-        "name": "Magnite, Inc.",
-        "pct": 5.62,
-        "price": 33.27,
-        "mkt_cap": 4776223744,
-        "atr_pct": 3.87,
-        "adr_pct": 3.78
-      }
-    ],
-    "etf_top5": [],
-    "etf_bottom5": []
-  },
-  "n2": {
-    "slot": "n2",
-    "time_label": "12:30 PM ET",
-    "triggered_at": "2026-12-25T16:28:32.969492-05:00",
-    "alert_count": 5,
-    "alerts": [
-      {
-        "type": "stock",
-        "ticker": "AGLT",
-        "label": "AGLT",
-        "symbol": "AGLT",
-        "name": "Agility Robotics, Inc.",
-        "pct": 22.83,
-        "price": 17.86,
-        "mkt_cap": 4323725312,
-        "atr_pct": 9.84,
-        "adr_pct": 15.33
-      },
-      {
-        "type": "stock",
-        "ticker": "LYCA",
-        "label": "LYCA",
-        "symbol": "LYCA",
-        "name": "Lycia Therapeutics, Inc.",
-        "pct": 10.19,
-        "price": 46.81,
-        "mkt_cap": 2701111808,
-        "atr_pct": 9.16,
-        "adr_pct": 10.4
-      },
-      {
-        "type": "stock",
-        "ticker": "GNRC",
-        "label": "GNRC",
-        "symbol": "GNRC",
-        "name": "Generac Holdlings Inc.",
-        "pct": 6.41,
-        "price": 239.55,
-        "mkt_cap": 14130810880,
-        "atr_pct": 4.58,
-        "adr_pct": 4.19
-      },
-      {
-        "type": "stock",
-        "ticker": "HSAI",
-        "label": "HSAI",
-        "symbol": "HSAI",
-        "name": "Hesai Group",
-        "pct": 5.71,
-        "price": 17.77,
-        "mkt_cap": 2772955904,
-        "atr_pct": 5.25,
-        "adr_pct": 4.23
-      },
-      {
-        "type": "stock",
-        "ticker": "MGNI",
-        "label": "MGNI",
-        "symbol": "MGNI",
-        "name": "Magnite, Inc.",
-        "pct": 5.62,
-        "price": 33.27,
-        "mkt_cap": 4776223744,
-        "atr_pct": 3.87,
-        "adr_pct": 3.78
-      }
-    ],
-    "etf_top5": [],
-    "etf_bottom5": [],
-    "sector_rotation": []
   }
 }
