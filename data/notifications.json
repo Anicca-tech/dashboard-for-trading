@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updated_at": "2026-12-29T14:05:34.253337-05:00",
+  "updated_at": "2026-12-29T16:08:58.454567-05:00",
   "n3": {
     "slot": "n3",
     "time_label": "3:30 PM ET",
@@ -59,5 +59,75 @@
     "etf_top5": [],
     "etf_bottom5": [],
     "indices_range": []
+  },
+  "n1": {
+    "slot": "n1",
+    "time_label": "10:00 AM ET",
+    "triggered_at": "2026-12-29T16:08:58.454567-05:00",
+    "alert_count": 5,
+    "alerts": [
+      {
+        "type": "stock",
+        "ticker": "AGLT",
+        "label": "AGLT",
+        "symbol": "AGLT",
+        "name": "Agility Robotics, Inc.",
+        "pct": -7.25,
+        "price": 14.71,
+        "mkt_cap": 3561142272,
+        "atr_pct": 12.9,
+        "adr_pct": 14.73
+      },
+      {
+        "type": "stock",
+        "ticker": "MRNA",
+        "label": "MRNA",
+        "symbol": "MRNA",
+        "name": "Moderna, Inc.",
+        "pct": 6.89,
+        "price": 251.0,
+        "mkt_cap": 101559861248,
+        "atr_pct": 7.81,
+        "adr_pct": 7.28
+      },
+      {
+        "type": "stock",
+        "ticker": "BEP",
+        "label": "BEP",
+        "symbol": "BEP",
+        "name": "Brookfield Renewable Partners I",
+        "pct": 6.75,
+        "price": 37.01,
+        "mkt_cap": 25301110784,
+        "atr_pct": 3.49,
+        "adr_pct": 3.41
+      },
+      {
+        "type": "stock",
+        "ticker": "INSW",
+        "label": "INSW",
+        "symbol": "INSW",
+        "name": "International Seaways, Inc.",
+        "pct": 6.09,
+        "price": 118.14,
+        "mkt_cap": 6043492864,
+        "atr_pct": 3.68,
+        "adr_pct": 3.66
+      },
+      {
+        "type": "stock",
+        "ticker": "PBF",
+        "label": "PBF",
+        "symbol": "PBF",
+        "name": "PBF Energy Inc.",
+        "pct": 5.77,
+        "price": 64.78,
+        "mkt_cap": 7860049408,
+        "atr_pct": 3.98,
+        "adr_pct": 4.24
+      }
+    ],
+    "etf_top5": [],
+    "etf_bottom5": []
   }
 }
