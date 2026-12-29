@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updated_at": "2026-12-29T16:35:32.587129-05:00",
+  "updated_at": "2026-12-29T17:19:32.891363-05:00",
   "n3": {
     "slot": "n3",
     "time_label": "3:30 PM ET",
@@ -153,5 +153,88 @@
     ],
     "etf_top5": [],
     "etf_bottom5": []
+  },
+  "n2": {
+    "slot": "n2",
+    "time_label": "12:30 PM ET",
+    "triggered_at": "2026-12-29T17:19:32.891363-05:00",
+    "alert_count": 6,
+    "alerts": [
+      {
+        "type": "stock",
+        "ticker": "AGLT",
+        "label": "AGLT",
+        "symbol": "AGLT",
+        "name": "Agility Robotics, Inc.",
+        "pct": -7.25,
+        "price": 14.71,
+        "mkt_cap": 3561142272,
+        "atr_pct": 12.9,
+        "adr_pct": 14.73
+      },
+      {
+        "type": "stock",
+        "ticker": "BEP",
+        "label": "BEP",
+        "symbol": "BEP",
+        "name": "Brookfield Renewable Partners I",
+        "pct": 6.92,
+        "price": 37.07,
+        "mkt_cap": 25342128128,
+        "atr_pct": 3.48,
+        "adr_pct": 3.41
+      },
+      {
+        "type": "stock",
+        "ticker": "MRNA",
+        "label": "MRNA",
+        "symbol": "MRNA",
+        "name": "Moderna, Inc.",
+        "pct": 6.89,
+        "price": 251.0,
+        "mkt_cap": 101559861248,
+        "atr_pct": 7.81,
+        "adr_pct": 7.28
+      },
+      {
+        "type": "stock",
+        "ticker": "INSW",
+        "label": "INSW",
+        "symbol": "INSW",
+        "name": "International Seaways, Inc.",
+        "pct": 6.09,
+        "price": 118.14,
+        "mkt_cap": 6043492864,
+        "atr_pct": 3.68,
+        "adr_pct": 3.66
+      },
+      {
+        "type": "stock",
+        "ticker": "PBF",
+        "label": "PBF",
+        "symbol": "PBF",
+        "name": "PBF Energy Inc.",
+        "pct": 5.78,
+        "price": 64.79,
+        "mkt_cap": 7860655616,
+        "atr_pct": 3.98,
+        "adr_pct": 4.24
+      },
+      {
+        "type": "stock",
+        "ticker": "S",
+        "label": "S",
+        "symbol": "S",
+        "name": "SentinelOne, Inc.",
+        "pct": 5.02,
+        "price": 36.58,
+        "mkt_cap": 12690209792,
+        "atr_pct": 4.19,
+        "adr_pct": 5.05
+      }
+    ],
+    "etf_top5": [],
+    "etf_bottom5": [],
+    "sector_rotation": []
   }
 }
