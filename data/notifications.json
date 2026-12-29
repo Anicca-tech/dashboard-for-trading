@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updated_at": "2026-12-28T19:35:37.743167-05:00",
+  "updated_at": "2026-12-28T19:43:16.915849-05:00",
   "n3": {
     "slot": "n3",
     "time_label": "3:30 PM ET",
@@ -141,5 +141,76 @@
     ],
     "etf_top5": [],
     "etf_bottom5": []
+  },
+  "n2": {
+    "slot": "n2",
+    "time_label": "12:30 PM ET",
+    "triggered_at": "2026-12-28T19:43:16.915849-05:00",
+    "alert_count": 5,
+    "alerts": [
+      {
+        "type": "stock",
+        "ticker": "AGLT",
+        "label": "AGLT",
+        "symbol": "AGLT",
+        "name": "Agility Robotics, Inc.",
+        "pct": -11.2,
+        "price": 15.86,
+        "mkt_cap": 3839545600,
+        "atr_pct": 11.5,
+        "adr_pct": 15.02
+      },
+      {
+        "type": "stock",
+        "ticker": "QNT",
+        "label": "QNT",
+        "symbol": "QNT",
+        "name": "Quantinuum Inc.",
+        "pct": -7.28,
+        "price": 59.36,
+        "mkt_cap": 15902200832,
+        "atr_pct": 9.55,
+        "adr_pct": 11.87
+      },
+      {
+        "type": "stock",
+        "ticker": "YOU",
+        "label": "YOU",
+        "symbol": "YOU",
+        "name": "Clear Secure, Inc.",
+        "pct": 6.54,
+        "price": 58.12,
+        "mkt_cap": 8768877568,
+        "atr_pct": 5.69,
+        "adr_pct": 6.26
+      },
+      {
+        "type": "stock",
+        "ticker": "MRNA",
+        "label": "MRNA",
+        "symbol": "MRNA",
+        "name": "Moderna, Inc.",
+        "pct": -6.39,
+        "price": 234.82,
+        "mkt_cap": 95013093376,
+        "atr_pct": 8.18,
+        "adr_pct": 7.27
+      },
+      {
+        "type": "stock",
+        "ticker": "IQMX",
+        "label": "IQMX",
+        "symbol": "IQMX",
+        "name": "IQM Quantum Computers Oyj",
+        "pct": -5.42,
+        "price": 12.73,
+        "mkt_cap": 2553222912,
+        "atr_pct": 10.44,
+        "adr_pct": 10.57
+      }
+    ],
+    "etf_top5": [],
+    "etf_bottom5": [],
+    "sector_rotation": []
   }
 }
