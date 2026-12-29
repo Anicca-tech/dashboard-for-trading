@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-25T20:03:25.462267-05:00",
-  "as_of": "Dec 25, 2026 08:03 PM ET",
-  "count": 0,
-  "movers": []
+  "generated_at": "2026-12-28T22:36:12.803322-05:00",
+  "as_of": "Dec 28, 2026 10:36 PM ET",
+  "count": 1,
+  "movers": [
+    {
+      "ticker": "IONQ",
+      "name": "IonQ, Inc.",
+      "ah_pct": 6.02,
+      "ah_price": 31.35,
+      "reg_price": 29.57,
+      "mkt_cap": 13687416832,
+      "volume": 21257357,
+      "catalyst": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage \u2014  BE, NVDA, ASML, AAPL, IONQ"
+    }
+  ]
 }
