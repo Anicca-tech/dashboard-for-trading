@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "updated_at": "2026-12-30T15:41:59.495604-05:00",
+  "updated_at": "2026-12-30T17:20:20.129664-05:00",
   "n3": {
     "slot": "n3",
     "time_label": "3:30 PM ET",
@@ -429,5 +429,172 @@
     ],
     "etf_top5": [],
     "etf_bottom5": []
+  },
+  "n2": {
+    "slot": "n2",
+    "time_label": "12:30 PM ET",
+    "triggered_at": "2026-12-30T17:20:20.129664-05:00",
+    "alert_count": 13,
+    "alerts": [
+      {
+        "type": "stock",
+        "ticker": "AVPT",
+        "label": "AVPT",
+        "symbol": "AVPT",
+        "name": "AvePoint, Inc.",
+        "pct": 13.49,
+        "price": 22.04,
+        "mkt_cap": 4630090240,
+        "atr_pct": 3.59,
+        "adr_pct": 3.88
+      },
+      {
+        "type": "stock",
+        "ticker": "BB",
+        "label": "BB",
+        "symbol": "BB",
+        "name": "BlackBerry Limited",
+        "pct": 11.66,
+        "price": 14.46,
+        "mkt_cap": 8444959232,
+        "atr_pct": 5.29,
+        "adr_pct": 6.22
+      },
+      {
+        "type": "stock",
+        "ticker": "RBRK",
+        "label": "RBRK",
+        "symbol": "RBRK",
+        "name": "Rubrik, Inc.",
+        "pct": 10.17,
+        "price": 164.62,
+        "mkt_cap": 34434183168,
+        "atr_pct": 4.82,
+        "adr_pct": 7.04
+      },
+      {
+        "type": "stock",
+        "ticker": "AGLT",
+        "label": "AGLT",
+        "symbol": "AGLT",
+        "name": "Agility Robotics, Inc.",
+        "pct": -9.59,
+        "price": 13.3,
+        "mkt_cap": 3219795456,
+        "atr_pct": 14.62,
+        "adr_pct": 14.7
+      },
+      {
+        "type": "stock",
+        "ticker": "NTSK",
+        "label": "NTSK",
+        "symbol": "NTSK",
+        "name": "Netskope, Inc.",
+        "pct": 8.17,
+        "price": 44.88,
+        "mkt_cap": 18696052736,
+        "atr_pct": 5.33,
+        "adr_pct": 7.14
+      },
+      {
+        "type": "stock",
+        "ticker": "S",
+        "label": "S",
+        "symbol": "S",
+        "name": "SentinelOne, Inc.",
+        "pct": 7.74,
+        "price": 39.41,
+        "mkt_cap": 13671983104,
+        "atr_pct": 4.44,
+        "adr_pct": 5.38
+      },
+      {
+        "type": "stock",
+        "ticker": "FIGS",
+        "label": "FIGS",
+        "symbol": "FIGS",
+        "name": "FIGS, Inc.",
+        "pct": -6.44,
+        "price": 20.79,
+        "mkt_cap": 3446392064,
+        "atr_pct": 4.89,
+        "adr_pct": 4.3
+      },
+      {
+        "type": "stock",
+        "ticker": "KMX",
+        "label": "KMX",
+        "symbol": "KMX",
+        "name": "CarMax Inc",
+        "pct": -5.73,
+        "price": 57.42,
+        "mkt_cap": 8092110336,
+        "atr_pct": 4.74,
+        "adr_pct": 4.27
+      },
+      {
+        "type": "stock",
+        "ticker": "RDWR",
+        "label": "RDWR",
+        "symbol": "RDWR",
+        "name": "Radware Ltd.",
+        "pct": 5.67,
+        "price": 52.54,
+        "mkt_cap": 2211013888,
+        "atr_pct": 4.79,
+        "adr_pct": 5.68
+      },
+      {
+        "type": "stock",
+        "ticker": "BRVE",
+        "label": "BRVE",
+        "symbol": "BRVE",
+        "name": "Braveheart Bio, Inc.",
+        "pct": -5.4,
+        "price": 30.51,
+        "mkt_cap": 2504007424,
+        "atr_pct": 12.27,
+        "adr_pct": 10.6
+      },
+      {
+        "type": "stock",
+        "ticker": "SMDS",
+        "label": "SMDS",
+        "symbol": "SMDS",
+        "name": "DS SMITH PLC",
+        "pct": -5.32,
+        "price": 10.15,
+        "mkt_cap": 2411639808,
+        "atr_pct": 5.53,
+        "adr_pct": 7.11
+      },
+      {
+        "type": "stock",
+        "ticker": "CVLT",
+        "label": "CVLT",
+        "symbol": "CVLT",
+        "name": "Commvault Systems, Inc.",
+        "pct": 5.28,
+        "price": 198.36,
+        "mkt_cap": 8115421696,
+        "atr_pct": 3.37,
+        "adr_pct": 4.11
+      },
+      {
+        "type": "stock",
+        "ticker": "TARS",
+        "label": "TARS",
+        "symbol": "TARS",
+        "name": "Tarsus Pharmaceuticals, Inc.",
+        "pct": -5.0,
+        "price": 72.55,
+        "mkt_cap": 3577117952,
+        "atr_pct": 4.89,
+        "adr_pct": 4.59
+      }
+    ],
+    "etf_top5": [],
+    "etf_bottom5": [],
+    "sector_rotation": []
   }
 }
