@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "updated_at": "2026-12-30T14:05:35.214268-05:00",
+  "updated_at": "2026-12-30T15:41:59.495604-05:00",
   "n3": {
     "slot": "n3",
     "time_label": "3:30 PM ET",
@@ -215,5 +215,219 @@
     "etf_top5": [],
     "etf_bottom5": [],
     "indices_range": []
+  },
+  "n1": {
+    "slot": "n1",
+    "time_label": "10:00 AM ET",
+    "triggered_at": "2026-12-30T15:41:59.495604-05:00",
+    "alert_count": 17,
+    "alerts": [
+      {
+        "type": "stock",
+        "ticker": "AVPT",
+        "label": "AVPT",
+        "symbol": "AVPT",
+        "name": "AvePoint, Inc.",
+        "pct": 13.08,
+        "price": 21.96,
+        "mkt_cap": 4613283840,
+        "atr_pct": 3.6,
+        "adr_pct": 3.88
+      },
+      {
+        "type": "stock",
+        "ticker": "BB",
+        "label": "BB",
+        "symbol": "BB",
+        "name": "BlackBerry Limited",
+        "pct": 11.08,
+        "price": 14.38,
+        "mkt_cap": 8401157632,
+        "atr_pct": 5.31,
+        "adr_pct": 6.22
+      },
+      {
+        "type": "stock",
+        "ticker": "RBRK",
+        "label": "RBRK",
+        "symbol": "RBRK",
+        "name": "Rubrik, Inc.",
+        "pct": 9.9,
+        "price": 164.22,
+        "mkt_cap": 34350514176,
+        "atr_pct": 4.84,
+        "adr_pct": 7.04
+      },
+      {
+        "type": "stock",
+        "ticker": "AGLT",
+        "label": "AGLT",
+        "symbol": "AGLT",
+        "name": "Agility Robotics, Inc.",
+        "pct": -9.21,
+        "price": 13.36,
+        "mkt_cap": 3233110272,
+        "atr_pct": 14.57,
+        "adr_pct": 14.7
+      },
+      {
+        "type": "stock",
+        "ticker": "S",
+        "label": "S",
+        "symbol": "S",
+        "name": "SentinelOne, Inc.",
+        "pct": 8.28,
+        "price": 39.61,
+        "mkt_cap": 13741332480,
+        "atr_pct": 4.42,
+        "adr_pct": 5.38
+      },
+      {
+        "type": "stock",
+        "ticker": "NTSK",
+        "label": "NTSK",
+        "symbol": "NTSK",
+        "name": "Netskope, Inc.",
+        "pct": 8.17,
+        "price": 44.88,
+        "mkt_cap": 18696052736,
+        "atr_pct": 5.33,
+        "adr_pct": 7.14
+      },
+      {
+        "type": "stock",
+        "ticker": "ULCC",
+        "label": "ULCC",
+        "symbol": "ULCC",
+        "name": "Frontier Group Holdings, Inc.",
+        "pct": 7.15,
+        "price": 8.69,
+        "mkt_cap": 2002328448,
+        "atr_pct": 5.95,
+        "adr_pct": 5.89
+      },
+      {
+        "type": "stock",
+        "ticker": "FIGS",
+        "label": "FIGS",
+        "symbol": "FIGS",
+        "name": "FIGS, Inc.",
+        "pct": -6.62,
+        "price": 20.75,
+        "mkt_cap": 3439761152,
+        "atr_pct": 4.9,
+        "adr_pct": 4.3
+      },
+      {
+        "type": "stock",
+        "ticker": "REPL",
+        "label": "REPL",
+        "symbol": "REPL",
+        "name": "Replimune Group, Inc.",
+        "pct": -5.93,
+        "price": 22.52,
+        "mkt_cap": 2134905088,
+        "atr_pct": 5.59,
+        "adr_pct": 5.37
+      },
+      {
+        "type": "stock",
+        "ticker": "RDWR",
+        "label": "RDWR",
+        "symbol": "RDWR",
+        "name": "Radware Ltd.",
+        "pct": 5.42,
+        "price": 52.41,
+        "mkt_cap": 2205753600,
+        "atr_pct": 4.8,
+        "adr_pct": 5.68
+      },
+      {
+        "type": "stock",
+        "ticker": "KMX",
+        "label": "KMX",
+        "symbol": "KMX",
+        "name": "CarMax Inc",
+        "pct": -5.42,
+        "price": 57.61,
+        "mkt_cap": 8118886912,
+        "atr_pct": 4.71,
+        "adr_pct": 4.26
+      },
+      {
+        "type": "stock",
+        "ticker": "BRVE",
+        "label": "BRVE",
+        "symbol": "BRVE",
+        "name": "Braveheart Bio, Inc.",
+        "pct": -5.27,
+        "price": 30.55,
+        "mkt_cap": 2507290368,
+        "atr_pct": 12.26,
+        "adr_pct": 10.6
+      },
+      {
+        "type": "stock",
+        "ticker": "SMDS",
+        "label": "SMDS",
+        "symbol": "SMDS",
+        "name": "DS SMITH PLC",
+        "pct": -5.22,
+        "price": 10.16,
+        "mkt_cap": 2414016000,
+        "atr_pct": 5.49,
+        "adr_pct": 7.08
+      },
+      {
+        "type": "stock",
+        "ticker": "FTRE",
+        "label": "FTRE",
+        "symbol": "FTRE",
+        "name": "Fortrea Holdings Inc.",
+        "pct": -5.2,
+        "price": 22.24,
+        "mkt_cap": 2146160000,
+        "atr_pct": 4.68,
+        "adr_pct": 4.95
+      },
+      {
+        "type": "stock",
+        "ticker": "GEO",
+        "label": "GEO",
+        "symbol": "GEO",
+        "name": "Geo Group Inc (The) REIT",
+        "pct": -5.2,
+        "price": 32.16,
+        "mkt_cap": 4232227584,
+        "atr_pct": 3.64,
+        "adr_pct": 3.64
+      },
+      {
+        "type": "stock",
+        "ticker": "TENB",
+        "label": "TENB",
+        "symbol": "TENB",
+        "name": "Tenable Holdings, Inc.",
+        "pct": 5.07,
+        "price": 62.53,
+        "mkt_cap": 6534861824,
+        "atr_pct": 4.71,
+        "adr_pct": 5.7
+      },
+      {
+        "type": "stock",
+        "ticker": "TMDX",
+        "label": "TMDX",
+        "symbol": "TMDX",
+        "name": "TransMedics Group, Inc.",
+        "pct": -5.03,
+        "price": 92.23,
+        "mkt_cap": 3203506176,
+        "atr_pct": 4.68,
+        "adr_pct": 4.37
+      }
+    ],
+    "etf_top5": [],
+    "etf_bottom5": []
   }
 }
