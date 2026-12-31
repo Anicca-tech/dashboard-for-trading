@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-29T20:50:05.465750-05:00",
-  "as_of": "Dec 29, 2026 08:50 PM ET",
-  "count": 0,
-  "movers": []
+  "generated_at": "2026-12-30T20:38:13.694819-05:00",
+  "as_of": "Dec 30, 2026 08:38 PM ET",
+  "count": 1,
+  "movers": [
+    {
+      "ticker": "MSTR",
+      "name": "Strategy Inc",
+      "ah_pct": 6.33,
+      "ah_price": 66.37,
+      "reg_price": 62.42,
+      "mkt_cap": 27496226816,
+      "volume": 24312791,
+      "catalyst": "Post-market move"
+    }
+  ]
 }
